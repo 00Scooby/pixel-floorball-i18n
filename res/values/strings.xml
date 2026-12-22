@@ -208,6 +208,8 @@
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_check">CHECK</string>
     <!-- Max ~6 chars -->
+    <string name="ctrl_btn_dive">DIVE</string>
+    <!-- Max ~6 chars -->
     <string name="ctrl_btn_pass">PASS</string>
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_switch">SWAP</string>
@@ -269,6 +271,12 @@
     <string name="game_banner_period_end">END OF PERIOD %1$d</string>
     <!-- Max ~14 chars -->
     <string name="game_banner_full_time">FULL TIME!</string>
+    <!-- Max ~16 chars -->
+    <string name="game_banner_overtime">OVERTIME 10:00</string>
+    <!-- Max ~32 chars -->
+    <string name="game_banner_overtime_sub">GOLDEN GOAL · NEXT GOAL WINS</string>
+    <!-- Max ~18 chars -->
+    <string name="game_banner_golden_goal">GOLDEN GOAL! %1$s!</string>
     <!-- Max ~10 chars -->
     <string name="game_popup_zone_ko">ZONE KO!</string>
     <!-- Max ~16 chars -->
@@ -407,12 +415,33 @@
     <string name="settings_reset_records">RESET RECORDS</string>
     <string name="settings_controls_title">CONTROLS (TOUCH &amp; BLUETOOTH)</string>
     <string name="settings_controls_body">• D-Pad / Left Stick: Move &amp; aim\n• A: Pass / Switch player\n• B: Shoot (hold = charge) / Bodycheck KO\n• S / X / R1: SuperShot (5 steps / volley) or High Lob</string>
+    <string name="settings_hud_editor_cta">CUSTOMIZE CONTROLS (HUD)</string>
     <string name="settings_info_title">INFO</string>
     <string name="settings_info_ai_disclaimer">This game is developed with AI assistance (including Google AI Studio and Gemini). Concept, gameplay design, balancing, testing, and final review of all changes remain with the developer.</string>
     <!-- Max ~220 chars -->
     <string name="settings_sponsor_hint">Interested in a rink board or floor slot? Pixel sizes, open slots, and details are on our sponsor page. Arena slots are independent of AdMob and stay visible even with ad-free.</string>
     <!-- Max ~22 chars -->
     <string name="settings_sponsor_cta">INFO &amp; BOOKING</string>
+
+    <!-- Match-End Tie-Breaker Rule (Quick Match Setup) -->
+    <string name="setup_tiebreaker_title">IF TIED AFTER 3x20:00</string>
+    <string name="setup_tiebreaker_full_time">Full Time</string>
+    <string name="setup_tiebreaker_ot_pen">OT &amp; Penalty</string>
+
+    <!-- HUD Interface Editor -->
+    <string name="hud_editor_title">INTERFACE EDITOR</string>
+    <string name="hud_editor_hint">Drag controls · Tap to select</string>
+    <string name="hud_editor_mode_fixed">Fixed</string>
+    <string name="hud_editor_mode_flexible">Flexible</string>
+    <string name="hud_editor_size">Size</string>
+    <string name="hud_editor_reset">Default</string>
+    <string name="hud_editor_cancel">Cancel</string>
+    <string name="hud_editor_save">Save</string>
+    <string name="hud_editor_el_joystick">Joystick</string>
+    <string name="hud_editor_el_a">A (Pass)</string>
+    <string name="hud_editor_el_b">B (Shot)</string>
+    <string name="hud_editor_el_s">S (Super)</string>
+    <string name="hud_editor_top_bar_reserved">HUD &amp; PAUSE (LOCKED)</string>
 
     <!-- 16 IFF Nations -->
     <string name="team_swe">Sweden</string>
@@ -428,6 +457,7 @@
     <string name="team_pol">Poland</string>
     <string name="team_phi">Philippines</string>
     <string name="team_tha">Thailand</string>
+    <string name="team_jpn">Japan</string>
     <string name="team_aus">Australia</string>
     <string name="team_can">Canada</string>
     <string name="team_slo">Slovenia</string>
