@@ -356,6 +356,10 @@
     <string name="settings_nickname_label">Spielername (LAN &amp; Online)</string>
     <string name="settings_language_title">SPRACHE</string>
     <string name="settings_language_system">System (Auto)</string>
+    <!-- Max ~90 chars -->
+    <string name="settings_translate_hint">Found a typo or want another language? Help translate on Crowdin.</string>
+    <!-- Max ~22 chars -->
+    <string name="settings_translate_cta">HELP ON CROWDIN</string>
     <string name="settings_relay_title">REMOTE-RELAY SERVER (WEBSOCKET)</string>
     <string name="settings_relay_desc">Optionale wss:// URL für Echtzeit-Matches über das Internet (OkHttp WebSocket). Leer lassen, wenn kein externer Relay betrieben wird.</string>
     <string name="settings_relay_hint">z.B. %1$s</string>
@@ -383,6 +387,10 @@
     <string name="settings_controls_body">• D-Pad / Linker Stick: Laufen &amp; Zielen\n• A: Pass / Spieler wechseln\n• B: Schuss (halten = laden) / Bodycheck-KO\n• S / X / R1: Superschuss (5 Schritte / Volley) oder Hoher Lupfer</string>
     <string name="settings_info_title">INFO</string>
     <string name="settings_info_ai_disclaimer">Dieses Spiel wird KI-unterstützt entwickelt (unter anderem mit Google AI Studio und Gemini). Konzept, Spielmechanik-Vorgaben, Balancing, Tests sowie die finale Prüfung aller Änderungen liegen beim Entwickler.</string>
+    <!-- Max ~220 chars -->
+    <string name="settings_sponsor_hint">Interested in a rink board or floor slot? Pixel sizes, open slots, and details are on our sponsor page. Arena slots are independent of AdMob and stay visible even with ad-free.</string>
+    <!-- Max ~22 chars -->
+    <string name="settings_sponsor_cta">INFO &amp; BOOKING</string>
     <!-- 16 IFF Nations -->
     <string name="team_swe">Schweden</string>
     <string name="team_fin">Finnland</string>
