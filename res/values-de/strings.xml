@@ -47,7 +47,6 @@
     <!-- Max ~14 chars -->
     <string name="common_kickoff_cta">ANPFIFF!</string>
     <!-- Start Screen -->
-    <string name="start_subtitle">8-BIT IFF WORLD ARCADE · 6 VS 6</string>
     <string name="start_mute_enable">Ton einschalten</string>
     <string name="start_mute_disable">Stummschalten</string>
     <!-- Max ~32 chars -->
@@ -59,7 +58,6 @@
     <!-- Max ~10 chars -->
     <string name="start_stat_goals">TORE</string>
     <!-- Max ~8 chars -->
-    <string name="start_stat_kos">KOs</string>
     <!-- Max ~10 chars -->
     <string name="start_partner_label">PARTNER:</string>
     <string name="start_open_sponsor_cd">Sponsor öffnen: %1$s</string>
@@ -95,9 +93,7 @@
     <!-- Max ~8 chars -->
     <string name="stat_shot">SCHUSS</string>
     <!-- Max ~8 chars -->
-    <string name="stat_check">CHECK</string>
     <!-- Max ~8 chars -->
-    <string name="stat_ko_res">KO-RES</string>
     <!-- Max ~8 chars -->
     <string name="stat_goalie">GOALIE</string>
     <string name="setup_supershot_label">SUPERSCHUSS: %1$s</string>
@@ -172,7 +168,7 @@
     <!-- Max ~14 chars -->
     <string name="wc_col_sf">HALBFINAL</string>
     <!-- Max ~16 chars -->
-    <string name="wc_col_medals">FINAL &amp; BRONZE</string>
+    <string name="wc_col_medals">FINALE &amp; BRONZE</string>
     <string name="wc_tbd">Noch offen</string>
     <string name="wc_stage_group">Gruppenphase</string>
     <string name="wc_stage_qf">Viertelfinal</string>
@@ -188,15 +184,12 @@
     <!-- Max ~6 chars (fits inside round action button) -->
     <string name="ctrl_btn_shot">SCHUSS</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_steal">STEAL</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_check">CHECK</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_pass">PASS</string>
+    <!-- Max ~6 chars -->
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_switch">WECHS</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_super">SUPER!</string>
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_lob">LUPF</string>
     <string name="pause_title">SPIEL PAUSIERT</string>
@@ -218,9 +211,7 @@
     <!-- Max ~18 chars -->
     <string name="summary_stat_saves_mega">PARADEN (MEGA)</string>
     <!-- Max ~16 chars -->
-    <string name="summary_stat_steals">STEALS</string>
     <!-- Max ~18 chars -->
-    <string name="summary_stat_kos_combined">KOs (CHECK/ZONE)</string>
     <!-- Max ~16 chars -->
     <string name="summary_stat_bodycheck_kos">BODYCHECK-KOs</string>
     <!-- Max ~16 chars -->
@@ -239,7 +230,6 @@
     <!-- Max ~12 chars -->
     <string name="game_banner_goal">TOR!</string>
     <!-- Max ~14 chars -->
-    <string name="game_banner_mega_save">MEGA SAVE!</string>
     <!-- Max ~14 chars -->
     <string name="game_banner_saved">GEHALTEN!</string>
     <!-- Max ~18 chars -->
@@ -250,12 +240,13 @@
     <string name="game_banner_period_end">DRITTEL %1$d BEENDET</string>
     <!-- Max ~14 chars -->
     <string name="game_banner_full_time">ENDE!</string>
+    <!-- Max ~16 chars -->
+    <!-- Max ~32 chars -->
+    <!-- Max ~18 chars -->
     <!-- Max ~10 chars -->
-    <string name="game_popup_zone_ko">ZONE KO!</string>
     <!-- Max ~16 chars -->
     <string name="game_banner_shooter_ready">SCHÜTZE BEREIT</string>
     <!-- Max ~38 chars -->
-    <string name="game_banner_penalty_sub">PENALTY %1$d/3 · %2$s</string>
     <!-- Max ~22 chars -->
     <string name="game_penalty_hint_ai">%1$s SCHIESST!</string>
     <!-- Max ~22 chars -->
@@ -275,13 +266,9 @@
     <!-- Max ~24 chars -->
     <string name="game_banner_penalty_duel_score">PENALTY-DUELL %1$d : %2$d</string>
     <!-- Max ~10 chars -->
-    <string name="game_hud_pen_round">PEN %1$d/3</string>
     <!-- Max ~4 chars -->
-    <string name="game_hud_period_prefix">P%1$d</string>
     <!-- Max ~4 chars -->
-    <string name="game_hud_ot">OT</string>
     <!-- Max ~4 chars -->
-    <string name="game_hud_sec_suffix">%1$dS</string>
     <!-- Local Wi-Fi LAN Lobby -->
     <string name="lan_title">LOKALER WLAN-MULTIPLAYER (OFFLINE)</string>
     <string name="lan_subtitle">TCP Lobby + UDP 25Hz Snapshots · NSD Auto-Erkennung &amp; Hotspot IP:Port</string>
@@ -298,7 +285,6 @@
     <string name="lan_no_hosts_hint">Noch kein Host über NSD gefunden. Bei Handy-Hotspot unten IP &amp; 4-stelligen Port direkt eingeben.</string>
     <string name="lan_manual_join_title">MANUELLER HOTSPOT-BEITRITT</string>
     <string name="lan_host_ip_label">Host-IP</string>
-    <string name="lan_port_label">Port</string>
     <string name="lan_connect_ip_port">PER IP &amp; PORT VERBINDEN</string>
     <string name="lan_status_idle">Status: Bereit</string>
     <string name="lan_status_listening">Status: Warte auf Mitspieler im WLAN...</string>
@@ -306,7 +292,6 @@
     <string name="lan_status_connected">Verbunden mit %1$s!</string>
     <string name="lan_status_error">Fehler: %1$s</string>
     <string name="lan_teams_ready_title">TEAMS &amp; BEREIT-STATUS</string>
-    <string name="lan_host_team_label">HOST: %1$s</string>
     <string name="lan_guest_team_label">GAST: %1$s</string>
     <!-- Max ~16 chars -->
     <string name="lan_ready_cta">BEREIT MELDEN</string>
@@ -327,7 +312,6 @@
     <string name="online_join_room_title">RAUM PER CODE BEITRETEN</string>
     <string name="online_room_code_input_label">6-stelliger Code</string>
     <string name="online_room_code_label">RAUMCODE</string>
-    <string name="online_host_slot">HOST: %1$s (%2$s)</string>
     <string name="online_guest_slot">GAST: %1$s (%2$s)</string>
     <string name="online_picking_team">Wählt Team...</string>
     <string name="online_waiting_guest">Warte auf Gast-Spieler...</string>
@@ -355,11 +339,9 @@
     <string name="settings_sfx_active">CHIPTUNE-SFX: AKTIV</string>
     <string name="settings_nickname_label">Spielername (LAN &amp; Online)</string>
     <string name="settings_language_title">SPRACHE</string>
-    <string name="settings_language_system">System (Auto)</string>
     <!-- Max ~90 chars -->
-    <string name="settings_translate_hint">Found a typo or want another language? Help translate on Crowdin.</string>
     <!-- Max ~22 chars -->
-    <string name="settings_translate_cta">HELP ON CROWDIN</string>
+    <string name="settings_translate_cta">HILF AUF CROWDIN</string>
     <string name="settings_relay_title">REMOTE-RELAY SERVER (WEBSOCKET)</string>
     <string name="settings_relay_desc">Optionale wss:// URL für Echtzeit-Matches über das Internet (OkHttp WebSocket). Leer lassen, wenn kein externer Relay betrieben wird.</string>
     <string name="settings_relay_hint">z.B. %1$s</string>
@@ -385,12 +367,11 @@
     <string name="settings_reset_records">REKORDE ZURÜCKSETZEN</string>
     <string name="settings_controls_title">STEUERUNG (TOUCH &amp; BLUETOOTH)</string>
     <string name="settings_controls_body">• D-Pad / Linker Stick: Laufen &amp; Zielen\n• A: Pass / Spieler wechseln\n• B: Schuss (halten = laden) / Bodycheck-KO\n• S / X / R1: Superschuss (5 Schritte / Volley) oder Hoher Lupfer</string>
-    <string name="settings_info_title">INFO</string>
     <string name="settings_info_ai_disclaimer">Dieses Spiel wird KI-unterstützt entwickelt (unter anderem mit Google AI Studio und Gemini). Konzept, Spielmechanik-Vorgaben, Balancing, Tests sowie die finale Prüfung aller Änderungen liegen beim Entwickler.</string>
     <!-- Max ~220 chars -->
-    <string name="settings_sponsor_hint">Interested in a rink board or floor slot? Pixel sizes, open slots, and details are on our sponsor page. Arena slots are independent of AdMob and stay visible even with ad-free.</string>
     <!-- Max ~22 chars -->
-    <string name="settings_sponsor_cta">INFO &amp; BOOKING</string>
+    <!-- Match-End Tie-Breaker Rule (Quick Match Setup) -->
+    <!-- HUD Interface Editor -->
     <!-- 16 IFF Nations -->
     <string name="team_swe">Schweden</string>
     <string name="team_fin">Finnland</string>
@@ -404,7 +385,6 @@
     <string name="team_den">Dänemark</string>
     <string name="team_pol">Polen</string>
     <string name="team_phi">Philippinen</string>
-    <string name="team_tha">Thailand</string>
     <string name="team_aus">Australien</string>
     <string name="team_can">Kanada</string>
     <string name="team_slo">Slowenien</string>
