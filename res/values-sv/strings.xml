@@ -61,7 +61,6 @@
     <!-- Max ~8 chars -->
     <string name="start_stat_kos">KO</string>
     <!-- Max ~10 chars -->
-    <string name="start_partner_label">PARTNERS:</string>
     <string name="start_open_sponsor_cd">Öppna sponsor: %1$s</string>
     <!-- Max ~22 chars -->
     <string name="start_menu_quick_match">SNABBMATCH</string>
@@ -72,9 +71,7 @@
     <!-- Max ~24 chars -->
     <string name="start_menu_penalty_duel">STRAFFLÄGGNING (3 MOT 3)</string>
     <!-- Max ~12 chars -->
-    <string name="start_menu_lan_wifi">WI-FI LAN</string>
     <!-- Max ~12 chars -->
-    <string name="start_menu_online">ONLINE</string>
     <!-- Max ~26 chars -->
     <string name="start_menu_settings">REKORD &amp; INSTÄLLNINGAR</string>
     <!-- Max ~16 chars -->
@@ -103,7 +100,6 @@
     <string name="setup_supershot_label">SUPERSKOTT: %1$s</string>
     <string name="setup_kit_header">STÄLL %1$s (%2$s) · FÄRGKONTROLL PÅ</string>
     <!-- Max ~10 chars -->
-    <string name="kit_choice_auto">Auto</string>
     <!-- Max ~10 chars -->
     <string name="kit_choice_home">Hemma</string>
     <!-- Max ~10 chars -->
@@ -176,12 +172,10 @@
     <string name="wc_tbd">Ej klart</string>
     <string name="wc_stage_group">Gruppspel</string>
     <string name="wc_stage_qf">Kvartsfinal</string>
-    <string name="wc_stage_sf">Semifinal</string>
     <string name="wc_stage_medals">Medaljmatcher</string>
     <string name="wc_stage_finished">VM avslutat</string>
     <string name="wc_fixture_group_day">Grupp %1$s · Omgång %2$d</string>
     <string name="wc_fixture_qf">Kvartsfinal %1$d</string>
-    <string name="wc_fixture_sf">Semifinal %1$d</string>
     <string name="wc_fixture_bronze">Bronsmatch</string>
     <string name="wc_fixture_final">VM-final</string>
     <!-- Game Screen: Touch Controls, Pause & Summaries -->
@@ -192,11 +186,10 @@
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_check">TACKL</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_pass">PASS</string>
+    <!-- Max ~6 chars -->
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_switch">BYT</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_super">SUPER!</string>
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_lob">LOBB</string>
     <string name="pause_title">MATCH PAUSAD</string>
@@ -243,13 +236,15 @@
     <!-- Max ~14 chars -->
     <string name="game_banner_saved">RÄDDAT!</string>
     <!-- Max ~18 chars -->
-    <string name="game_banner_period">PERIOD %1$d</string>
     <!-- Max ~34 chars -->
     <string name="game_banner_period_sub">SIDBYTE! · %1$d SUPERSKOTT</string>
     <!-- Max ~20 chars -->
     <string name="game_banner_period_end">PERIOD %1$d SLUT</string>
     <!-- Max ~14 chars -->
     <string name="game_banner_full_time">SLUT!</string>
+    <!-- Max ~16 chars -->
+    <!-- Max ~32 chars -->
+    <!-- Max ~18 chars -->
     <!-- Max ~10 chars -->
     <string name="game_popup_zone_ko">ZON-KO!</string>
     <!-- Max ~16 chars -->
@@ -277,11 +272,9 @@
     <!-- Max ~10 chars -->
     <string name="game_hud_pen_round">STR %1$d/3</string>
     <!-- Max ~4 chars -->
-    <string name="game_hud_period_prefix">P%1$d</string>
     <!-- Max ~4 chars -->
     <string name="game_hud_ot">FL</string>
     <!-- Max ~4 chars -->
-    <string name="game_hud_sec_suffix">%1$dS</string>
     <!-- Local Wi-Fi LAN Lobby -->
     <string name="lan_title">LOKALT WI-FI-FLERSPELARE (OFFLINE)</string>
     <string name="lan_subtitle">TCP-lobby + UDP 25Hz ögonblicksbilder · NSD-sökning &amp; Hotspot IP:Port</string>
@@ -298,7 +291,6 @@
     <string name="lan_no_hosts_hint">Ingen värd hittad via NSD ännu. Vid mobil-hotspot, ange IP och 4-siffrig port nedan.</string>
     <string name="lan_manual_join_title">MANUELL HOTSPOT-ANSLUTNING</string>
     <string name="lan_host_ip_label">Värd-IP</string>
-    <string name="lan_port_label">Port</string>
     <string name="lan_connect_ip_port">ANSLUT VIA IP &amp; PORT</string>
     <string name="lan_status_idle">Status: Redo</string>
     <string name="lan_status_listening">Status: Väntar på spelare på Wi-Fi...</string>
@@ -355,11 +347,8 @@
     <string name="settings_sfx_active">CHIPTUNE-LJUD: PÅ</string>
     <string name="settings_nickname_label">Spelarnamn (LAN &amp; Online)</string>
     <string name="settings_language_title">SPRÅK</string>
-    <string name="settings_language_system">System (Auto)</string>
     <!-- Max ~90 chars -->
-    <string name="settings_translate_hint">Found a typo or want another language? Help translate on Crowdin.</string>
     <!-- Max ~22 chars -->
-    <string name="settings_translate_cta">HELP ON CROWDIN</string>
     <string name="settings_relay_title">FJÄRR-RELAYSERVER (WEBSOCKET)</string>
     <string name="settings_relay_desc">Valfri wss://-URL för realtidsmatcher över internet (OkHttp WebSocket). Lämna tomt om ingen extern relay körs.</string>
     <string name="settings_relay_hint">t.ex. %1$s</string>
@@ -385,15 +374,13 @@
     <string name="settings_reset_records">NOLLSTÄLL REKORD</string>
     <string name="settings_controls_title">KONTROLLER (TOUCH &amp; BLUETOOTH)</string>
     <string name="settings_controls_body">• Styrkors / Vänster spak: Spring &amp; sikta\n• A: Pass / Byt spelare\n• B: Skott (håll = ladda) / Tackling-KO\n• S / X / R1: Superskott (5 steg / direktskott) eller hög lobb</string>
-    <string name="settings_info_title">INFO</string>
     <string name="settings_info_ai_disclaimer">Detta spel utvecklas med AI-stöd (bland annat Google AI Studio och Gemini). Koncept, spelmekanik, balansering, tester och slutlig granskning av alla ändringar ligger hos utvecklaren.</string>
     <!-- Max ~220 chars -->
-    <string name="settings_sponsor_hint">Interested in a rink board or floor slot? Pixel sizes, open slots, and details are on our sponsor page. Arena slots are independent of AdMob and stay visible even with ad-free.</string>
     <!-- Max ~22 chars -->
-    <string name="settings_sponsor_cta">INFO &amp; BOOKING</string>
+    <!-- Match-End Tie-Breaker Rule (Quick Match Setup) -->
+    <!-- HUD Interface Editor -->
     <!-- 16 IFF Nations -->
     <string name="team_swe">Sverige</string>
-    <string name="team_fin">Finland</string>
     <string name="team_cze">Tjeckien</string>
     <string name="team_lat">Lettland</string>
     <string name="team_sui">Schweiz</string>
@@ -404,7 +391,6 @@
     <string name="team_den">Danmark</string>
     <string name="team_pol">Polen</string>
     <string name="team_phi">Filippinerna</string>
-    <string name="team_tha">Thailand</string>
     <string name="team_aus">Australien</string>
     <string name="team_can">Kanada</string>
     <string name="team_slo">Slovenien</string>
