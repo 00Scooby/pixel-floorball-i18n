@@ -47,7 +47,6 @@
     <!-- Max ~14 chars -->
     <string name="common_kickoff_cta">ALOITUS!</string>
     <!-- Start Screen -->
-    <string name="start_subtitle">8-BIT IFF WORLD ARCADE · 6 VS 6</string>
     <string name="start_mute_enable">Äänet päälle</string>
     <string name="start_mute_disable">Mykistä äänet</string>
     <!-- Max ~32 chars -->
@@ -72,7 +71,6 @@
     <!-- Max ~24 chars -->
     <string name="start_menu_penalty_duel">RANKKARIKISA (3 VS 3)</string>
     <!-- Max ~12 chars -->
-    <string name="start_menu_lan_wifi">WI-FI LAN</string>
     <!-- Max ~12 chars -->
     <string name="start_menu_online">VERKKOPELI</string>
     <!-- Max ~26 chars -->
@@ -103,7 +101,6 @@
     <string name="setup_supershot_label">SUPERLAUKAUS: %1$s</string>
     <string name="setup_kit_header">PELIPAITA %1$s (%2$s) · VÄRITARKISTUS</string>
     <!-- Max ~10 chars -->
-    <string name="kit_choice_auto">Auto</string>
     <!-- Max ~10 chars -->
     <string name="kit_choice_home">Koti</string>
     <!-- Max ~10 chars -->
@@ -192,11 +189,11 @@
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_check">TAKLA</string>
     <!-- Max ~6 chars -->
+    <!-- Max ~6 chars -->
     <string name="ctrl_btn_pass">SYÖTTÖ</string>
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_switch">VAIHTO</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_super">SUPER!</string>
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_lob">NOSTO</string>
     <string name="pause_title">PELI TAUOLLA</string>
@@ -250,6 +247,9 @@
     <string name="game_banner_period_end">ERÄ %1$d PÄÄTTYI</string>
     <!-- Max ~14 chars -->
     <string name="game_banner_full_time">LOPPU!</string>
+    <!-- Max ~16 chars -->
+    <!-- Max ~32 chars -->
+    <!-- Max ~18 chars -->
     <!-- Max ~10 chars -->
     <string name="game_popup_zone_ko">ALUE-KO!</string>
     <!-- Max ~16 chars -->
@@ -281,7 +281,6 @@
     <!-- Max ~4 chars -->
     <string name="game_hud_ot">JA</string>
     <!-- Max ~4 chars -->
-    <string name="game_hud_sec_suffix">%1$dS</string>
     <!-- Local Wi-Fi LAN Lobby -->
     <string name="lan_title">PAIKALLINEN WI-FI-MONINPELI (OFFLINE)</string>
     <string name="lan_subtitle">TCP-aula + UDP 25Hz tilannekuvat · NSD-haku &amp; Hotspot IP:Portti</string>
@@ -357,9 +356,7 @@
     <string name="settings_language_title">KIELI</string>
     <string name="settings_language_system">Järjestelmä (Auto)</string>
     <!-- Max ~90 chars -->
-    <string name="settings_translate_hint">Found a typo or want another language? Help translate on Crowdin.</string>
     <!-- Max ~22 chars -->
-    <string name="settings_translate_cta">HELP ON CROWDIN</string>
     <string name="settings_relay_title">ETÄ-RELAYPALVELIN (WEBSOCKET)</string>
     <string name="settings_relay_desc">Valinnainen wss://-osoite reaaliaikaisiin verkko-otteluihin (OkHttp WebSocket). Jätä tyhjäksi, jos et käytä ulkoista relayta.</string>
     <string name="settings_relay_hint">esim. %1$s</string>
@@ -388,16 +385,14 @@
     <string name="settings_info_title">TIETOA</string>
     <string name="settings_info_ai_disclaimer">Tätä peliä kehitetään tekoälyn avustuksella (mm. Google AI Studio ja Gemini). Konsepti, pelimekaniikat, tasapainotus, testaus sekä kaikkien muutosten lopullinen tarkistus ovat kehittäjän vastuulla.</string>
     <!-- Max ~220 chars -->
-    <string name="settings_sponsor_hint">Interested in a rink board or floor slot? Pixel sizes, open slots, and details are on our sponsor page. Arena slots are independent of AdMob and stay visible even with ad-free.</string>
     <!-- Max ~22 chars -->
-    <string name="settings_sponsor_cta">INFO &amp; BOOKING</string>
+    <!-- Match-End Tie-Breaker Rule (Quick Match Setup) -->
+    <!-- HUD Interface Editor -->
     <!-- 16 IFF Nations -->
     <string name="team_swe">Ruotsi</string>
     <string name="team_fin">Suomi</string>
     <string name="team_cze">Tšekki</string>
-    <string name="team_lat">Latvia</string>
     <string name="team_sui">Sveitsi</string>
-    <string name="team_svk">Slovakia</string>
     <string name="team_ger">Saksa</string>
     <string name="team_nor">Norja</string>
     <string name="team_est">Viro</string>
@@ -405,9 +400,7 @@
     <string name="team_pol">Puola</string>
     <string name="team_phi">Filippiinit</string>
     <string name="team_tha">Thaimaa</string>
-    <string name="team_aus">Australia</string>
     <string name="team_can">Kanada</string>
-    <string name="team_slo">Slovenia</string>
     <!-- 16 Team SuperShots (Names: max ~18 chars for in-game banner) -->
     <!-- Max ~18 chars -->
     <string name="ss_meteor_beam_name">Meteorisäde</string>
