@@ -1,0 +1,339 @@
+<resources>
+    <!-- Schweizer Rechtschreibung (ss statt Eszett) & Unihockey-Terminologie (Ball statt Puck) -->
+
+    <!-- Common navigation & actions -->
+    <string name="common_back">Zurück</string>
+    <string name="common_continue">WEITER</string>
+    <string name="common_menu">MENÜ</string>
+    <string name="common_rematch">NOCHMAL</string>
+    <string name="common_play">SPIELEN</string>
+    <string name="common_new">NEU</string>
+    <string name="common_save">SPEICHERN</string>
+    <string name="common_saved">GESPEICHERT ✓</string>
+    <string name="common_switch">WECHSELN</string>
+    <string name="common_close">SCHLIESSEN</string>
+    <string name="common_leave">VERLASSEN</string>
+    <string name="common_search">SUCHEN</string>
+    <string name="common_join">BEITRETEN</string>
+    <string name="common_team">TEAM</string>
+    <string name="common_ready">BEREIT</string>
+    <string name="common_ready_checked">BEREIT ✓</string>
+    <string name="common_home">HEIM</string>
+    <string name="common_away">AUSWÄRTS</string>
+    <string name="common_guest">GAST</string>
+    <string name="common_host">HOST</string>
+    <string name="common_pause">Pause</string>
+    <string name="common_kickoff_cta">ANPFIFF!</string>
+
+    <!-- Start Screen -->
+    <string name="start_subtitle">8-BIT IFF WORLD ARCADE · 6 VS 6</string>
+    <string name="start_mute_enable">Ton einschalten</string>
+    <string name="start_mute_disable">Stummschalten</string>
+    <string name="start_preview_badge">16 IFF-TEAMS · 16 SUPERSCHÜSSE</string>
+    <string name="start_stat_wc_titles">WM-TITEL</string>
+    <string name="start_stat_wins">SIEGE</string>
+    <string name="start_stat_goals">TORE</string>
+    <string name="start_stat_kos">KOs</string>
+    <string name="start_partner_label">PARTNER:</string>
+    <string name="start_open_sponsor_cd">Sponsor öffnen: %1$s</string>
+    <string name="start_menu_quick_match">SCHNELLES MATCH</string>
+    <string name="start_menu_wc_new">WELTMEISTERSCHAFT (WM)</string>
+    <string name="start_menu_wc_continue">WM FORTSETZEN (16 TEAMS)</string>
+    <string name="start_menu_penalty_duel">PENALTY-DUELL (3 VS 3)</string>
+    <string name="start_menu_lan_wifi">WLAN LAN</string>
+    <string name="start_menu_online">ONLINE</string>
+    <string name="start_menu_settings">REKORDE &amp; EINSTELLUNGEN</string>
+    <string name="start_remove_ads_link">Ohne Werbung ›</string>
+
+    <!-- Quick Match & Penalty Setup Screen -->
+    <string name="setup_title_quick">SCHNELLES MATCH (6 VS 6)</string>
+    <string name="setup_title_penalty">PENALTY-DUELL (3 VS 3)</string>
+    <string name="setup_subtitle_pick_home">Wähle dein HEIM-Team (Blau)</string>
+    <string name="setup_subtitle_pick_away">Wähle den GAST-Gegner (Rot)</string>
+    <string name="setup_tab_home">HEIM: %1$s</string>
+    <string name="setup_tab_away">GAST: %1$s</string>
+    <string name="setup_iff_rank">IFF Weltrangliste #%1$d</string>
+    <string name="setup_world_rank">Weltrangliste #%1$d</string>
+    <string name="stat_speed">TEMPO</string>
+    <string name="stat_shot">SCHUSS</string>
+    <string name="stat_check">CHECK</string>
+    <string name="stat_ko_res">KO-RES</string>
+    <string name="stat_goalie">GOALIE</string>
+    <string name="setup_supershot_label">SUPERSCHUSS: %1$s</string>
+    <string name="setup_kit_header">TRIKOT %1$s (%2$s) · FARBPRÜFUNG AKTIV</string>
+    <string name="kit_choice_auto">Auto</string>
+    <string name="kit_choice_home">Heim</string>
+    <string name="kit_choice_away">Auswärts</string>
+    <string name="setup_surface_header">UNTERGRUND: %1$s (%2$s)</string>
+    <string name="setup_surface_simple">UNTERGRUND: %1$s</string>
+    <string name="setup_ai_difficulty">KI-SCHWIERIGKEIT</string>
+    <string name="setup_difficulty">SCHWIERIGKEIT</string>
+    <string name="setup_match_duration">SPIELZEIT</string>
+
+    <!-- Surfaces -->
+    <string name="surface_parquet_name">Hallenparkett</string>
+    <string name="surface_parquet_short">Parkett</string>
+    <string name="surface_parquet_desc">Schnell, präzise, ausgewogen</string>
+    <string name="surface_concrete_name">Betonplatz</string>
+    <string name="surface_concrete_short">Beton</string>
+    <string name="surface_concrete_desc">Uneben, Ball verspringt leicht</string>
+    <string name="surface_ice_name">Eisfläche</string>
+    <string name="surface_ice_short">Eis</string>
+    <string name="surface_ice_desc">Kaum Reibung, lange Rutschwege</string>
+    <string name="surface_carpet_name">Teppichboden</string>
+    <string name="surface_carpet_short">Teppich</string>
+    <string name="surface_carpet_desc">Hohe Reibung, harte Zweikämpfe</string>
+
+    <!-- Match durations & AI difficulty -->
+    <string name="duration_3x1">3 × 1 Min</string>
+    <string name="duration_3x2">3 × 2 Min</string>
+    <string name="duration_3x3">3 × 3 Min</string>
+    <string name="difficulty_easy">Leicht</string>
+    <string name="difficulty_normal">Mittel</string>
+    <string name="difficulty_hard">Profi</string>
+
+    <!-- World Cup Screen -->
+    <string name="wc_setup_title">IFF WELTMEISTERSCHAFT</string>
+    <string name="wc_setup_subtitle">16 Nationen · 4 Gruppen (A–D) · Viertel-, Halb-, Bronze- &amp; Final</string>
+    <string name="wc_start_button">WM STARTEN</string>
+    <string name="wc_hub_title">WM · %1$s</string>
+    <string name="wc_hub_subtitle">Dein Team: %1$s (%2$s)</string>
+    <string name="wc_tab_groups">GRUPPEN</string>
+    <string name="wc_tab_bracket">KO-BAUM</string>
+    <string name="wc_champion_banner">WELTMEISTER: %1$s!  2. %2$s · 3. %3$s</string>
+    <string name="wc_new_after_finish">NEUE WM</string>
+    <string name="wc_next_match_meta">· DU: %1$s (%2$s) · %3$s · %4$s</string>
+    <string name="wc_eliminated_prompt">%1$s ausgeschieden. Restliche KO-Runden simulieren?</string>
+    <string name="wc_simulate_rest">REST SIMULIEREN</string>
+    <string name="wc_group_title">GRUPPE %1$s</string>
+    <string name="wc_table_columns">SP  DIFF  PKT</string>
+    <string name="wc_ko_locked_title">KO-PHASE STARTET NACH DER GRUPPENPHASE</string>
+    <string name="wc_ko_locked_desc">Top 2 jeder Gruppe (A–D) erreichen das Viertelfinal.</string>
+    <string name="wc_col_qf">VIERTELFINAL</string>
+    <string name="wc_col_sf">HALBFINAL</string>
+    <string name="wc_col_medals">FINAL &amp; BRONZE</string>
+    <string name="wc_tbd">Noch offen</string>
+    <string name="wc_stage_group">Gruppenphase</string>
+    <string name="wc_stage_qf">Viertelfinal</string>
+    <string name="wc_stage_sf">Halbfinal</string>
+    <string name="wc_stage_medals">Medaillenrunde</string>
+    <string name="wc_stage_finished">WM beendet</string>
+    <string name="wc_fixture_group_day">Gruppe %1$s · Spieltag %2$d</string>
+    <string name="wc_fixture_qf">Viertelfinal %1$d</string>
+    <string name="wc_fixture_sf">Halbfinal %1$d</string>
+    <string name="wc_fixture_bronze">Spiel um Platz 3</string>
+    <string name="wc_fixture_final">WM-Final</string>
+
+    <!-- Game Screen: Touch Controls, Pause & Summaries -->
+    <string name="ctrl_btn_shot">SCHUSS</string>
+    <string name="ctrl_btn_steal">STEAL</string>
+    <string name="ctrl_btn_check">CHECK</string>
+    <string name="ctrl_btn_pass">PASS</string>
+    <string name="ctrl_btn_switch">WECHS</string>
+    <string name="ctrl_btn_super">SUPER!</string>
+    <string name="ctrl_btn_lob">LUPF</string>
+
+    <string name="pause_title">SPIEL PAUSIERT</string>
+    <string name="pause_controls_hint">Stick: 360° Laufen  ·  A: Pass / Spieler wechseln\nB kurz (&lt;0.2s): Steal  ·  B halten: Bodycheck / Schuss laden\nS: Lupfer / Superschuss  ·  Gegner-Schutzraum = ZONE KO!</string>
+    <string name="pause_resume">WEITERSPIELEN</string>
+    <string name="pause_sound_off">CHIPTUNE-TON: AUS (EINSCHALTEN)</string>
+    <string name="pause_sound_on">CHIPTUNE-TON: AN (STUMMSCHALTEN)</string>
+    <string name="pause_exit_match">MATCH VERLASSEN</string>
+
+    <string name="summary_period_title">DRITTEL %1$d ZUSAMMENFASSUNG</string>
+    <string name="summary_period_sub">DRITTEL %1$d: %2$d : %3$d  ·  SEITENWECHSEL FOLGT</string>
+    <string name="summary_waiting_host">WARTE AUF HOST FÜR DRITTEL %1$d...</string>
+    <string name="summary_next_period">WEITER ZU DRITTEL %1$d</string>
+    <string name="summary_team_wins">%1$s GEWINNT!</string>
+    <string name="summary_draw">UNENTSCHIEDEN!</string>
+    <string name="summary_stat_shots">SCHÜSSE</string>
+    <string name="summary_stat_saves">PARADEN</string>
+    <string name="summary_stat_saves_mega">PARADEN (MEGA)</string>
+    <string name="summary_stat_steals">STEALS</string>
+    <string name="summary_stat_kos_combined">KOs (CHECK/ZONE)</string>
+    <string name="summary_stat_bodycheck_kos">BODYCHECK-KOs</string>
+    <string name="summary_stat_zone_kos">ZONE-KOs</string>
+    <string name="summary_stat_supershots">SUPERSCHÜSSE</string>
+    <string name="summary_stat_possession">BALLBESITZ</string>
+    <string name="summary_top_scorer_one">BESTE(R) TORSCHÜTZE(IN): #%1$d %2$s (%3$s) · %4$d TOR</string>
+    <string name="summary_top_scorer_many">BESTE(R) TORSCHÜTZE(IN): #%1$d %2$s (%3$s) · %4$d TORE</string>
+
+    <!-- In-Game Pixel Canvas Banners & Popups -->
+    <string name="game_banner_faceoff">ANPFIFF!</string>
+    <string name="game_banner_goal_team">TOR! %1$s!</string>
+    <string name="game_banner_goal">TOR!</string>
+    <string name="game_banner_mega_save">MEGA SAVE!</string>
+    <string name="game_banner_saved">GEHALTEN!</string>
+    <string name="game_banner_period">DRITTEL %1$d</string>
+    <string name="game_banner_period_sub">SEITENWECHSEL! · %1$d SUPERSCHÜSSE</string>
+    <string name="game_banner_period_end">DRITTEL %1$d BEENDET</string>
+    <string name="game_banner_full_time">ENDE!</string>
+    <string name="game_popup_zone_ko">ZONE KO!</string>
+    <string name="game_banner_shooter_ready">SCHÜTZE BEREIT</string>
+    <string name="game_banner_penalty_sub">PENALTY %1$d/3 · %2$s</string>
+    <string name="game_penalty_hint_ai">%1$s SCHIESST!</string>
+    <string name="game_penalty_hint_you_shoot">DU (%1$s) SCHIESST!</string>
+    <string name="game_penalty_hint_you_goalie">DU IM TOR · %1$s GREIFT AN!</string>
+    <string name="game_banner_penalty_goal">TREFFER!</string>
+    <string name="game_banner_penalty_miss">DANEBEN!</string>
+    <string name="game_banner_penalty_violation">ÜBERTRETEN</string>
+    <string name="game_banner_penalty_crease_sub">SCHUTZRAUM BETRETEN · %1$s %2$d : %3$d %4$s</string>
+    <string name="game_banner_team_wins">%1$s GEWINNT!</string>
+    <string name="game_banner_penalty_duel_score">PENALTY-DUELL %1$d : %2$d</string>
+    <string name="game_hud_pen_round">PEN %1$d/3</string>
+    <string name="game_hud_period_prefix">P%1$d</string>
+    <string name="game_hud_ot">OT</string>
+    <string name="game_hud_sec_suffix">%1$dS</string>
+
+    <!-- Local Wi-Fi LAN Lobby -->
+    <string name="lan_title">LOKALER WLAN-MULTIPLAYER (OFFLINE)</string>
+    <string name="lan_subtitle">TCP Lobby + UDP 25Hz Snapshots · NSD Auto-Erkennung &amp; Hotspot IP:Port</string>
+    <string name="lan_mode_host">HOSTEN (P1)</string>
+    <string name="lan_mode_join">BEITRETEN (P2)</string>
+    <string name="lan_host_panel_title">WLAN / HOTSPOT HOST</string>
+    <string name="lan_your_ip">Deine lokale IP: %1$s</string>
+    <string name="lan_port_code">4-stelliger Port-Code: %1$d</string>
+    <string name="lan_host_active">HOST AKTIV (NEU STARTEN)</string>
+    <string name="lan_host_start">WLAN-HOST STARTEN</string>
+    <string name="lan_found_hosts">GEFUNDENE WLAN-HOSTS (NSD)</string>
+    <string name="lan_no_hosts_hint">Noch kein Host über NSD gefunden. Bei Handy-Hotspot unten IP &amp; 4-stelligen Port direkt eingeben.</string>
+    <string name="lan_manual_join_title">MANUELLER HOTSPOT-BEITRITT</string>
+    <string name="lan_host_ip_label">Host-IP</string>
+    <string name="lan_port_label">Port</string>
+    <string name="lan_connect_ip_port">PER IP &amp; PORT VERBINDEN</string>
+    <string name="lan_status_idle">Status: Bereit</string>
+    <string name="lan_status_listening">Status: Warte auf Mitspieler im WLAN...</string>
+    <string name="lan_status_connecting">Status: Verbinde...</string>
+    <string name="lan_status_connected">Verbunden mit %1$s!</string>
+    <string name="lan_status_error">Fehler: %1$s</string>
+    <string name="lan_teams_ready_title">TEAMS &amp; BEREIT-STATUS</string>
+    <string name="lan_host_team_label">HOST: %1$s</string>
+    <string name="lan_guest_team_label">GAST: %1$s</string>
+    <string name="lan_ready_cta">BEREIT MELDEN</string>
+
+    <!-- Online Lobby -->
+    <string name="online_auth_title">ONLINE-LOBBY (INTERNET)</string>
+    <string name="online_auth_subtitle">Google-Anmeldung für 6-stellige Firebase-Raumcodes</string>
+    <string name="online_sign_in_heading">MIT GOOGLE ANMELDEN</string>
+    <string name="online_sign_in_desc">Für Online-Raumcodes (Teamwahl &amp; Bereit-Status über Firebase Firestore) ist eine sichere Anmeldung mit Google erforderlich. Lokales Spiel &amp; WLAN-LAN funktionieren jederzeit ohne Login.</string>
+    <string name="online_signing_in">Anmeldung läuft...</string>
+    <string name="online_sign_in_button">MIT GOOGLE ANMELDEN</string>
+    <string name="online_lobby_title">ONLINE-LOBBY (FIREBASE)</string>
+    <string name="online_lobby_subtitle">Angemeldet als %1$s · 6-stelliger Raumcode</string>
+    <string name="online_sign_out">ABMELDEN</string>
+    <string name="online_create_room_title">NEUEN RAUM ERSTELLEN</string>
+    <string name="online_create_room_desc">Erzeugt einen 6-stelligen Raumcode in Firestore. Teile den Code mit deinem Gegner.</string>
+    <string name="online_create_room_button">RAUMCODE ERSTELLEN</string>
+    <string name="online_join_room_title">RAUM PER CODE BEITRETEN</string>
+    <string name="online_room_code_input_label">6-stelliger Code</string>
+    <string name="online_room_code_label">RAUMCODE</string>
+    <string name="online_host_slot">HOST: %1$s (%2$s)</string>
+    <string name="online_guest_slot">GAST: %1$s (%2$s)</string>
+    <string name="online_picking_team">Wählt Team...</string>
+    <string name="online_waiting_guest">Warte auf Gast-Spieler...</string>
+    <string name="online_start_match">MATCH STARTEN</string>
+    <string name="online_relay_status_title">ECHTZEIT-RELAY STATUS</string>
+    <string name="online_relay_connected">WebSocket-Relay verbunden (%1$s). Echtzeit-Match über Internet startbereit!</string>
+    <string name="online_relay_connecting">Verbinde mit WebSocket-Relay (%1$s)...</string>
+    <string name="online_relay_unconfigured">Kein WebSocket-Relay konfiguriert. Die Firestore-Lobby (Raumcode, Teamwahl, Bereit) funktioniert live – für das 60-Hz-Match über das Internet bitte eine wss:// Relay-URL in den Einstellungen eintragen.</string>
+    <string name="online_relay_error">Relay nicht erreichbar: %1$s. Prüfe die Server-URL in den Einstellungen.</string>
+    <string name="online_relay_none">Kein Relay-Server eingetragen.</string>
+    <string name="online_relay_ready">Relay bereit: %1$s</string>
+    <string name="online_relay_unconfigured_short">Kein Relay-Server konfiguriert (siehe Einstellungen).</string>
+    <string name="online_configure_relay">RELAY-URL KONFIGURIEREN</string>
+    <string name="online_arch_note_title">ARCHITEKTUR-HINWEIS</string>
+    <string name="online_arch_note_body">• Lobby &amp; Raumcodes: Live über Firebase Firestore.\n• Match-Physik: Host-Authoritative (60 Hz Host, 25 Hz Snapshots).\n• Kein Internet? Nutze WLAN-LAN direkt ohne Server!</string>
+    <string name="online_error_room_closed">Raum %1$s wurde vom Host geschlossen.</string>
+    <string name="online_error_lobby_conn">Lobby-Verbindungsfehler</string>
+    <string name="online_error_create_failed">Raum konnte nicht erstellt werden.</string>
+    <string name="online_error_join_failed">Beitritt fehlgeschlagen.</string>
+
+    <!-- Settings & Records Screen -->
+    <string name="settings_title">REKORDE &amp; EINSTELLUNGEN</string>
+    <string name="settings_subtitle">Lokal gespeichert (DataStore) · Bluetooth-Gamepad wird automatisch erkannt</string>
+    <string name="settings_audio_profile">AUDIO &amp; PROFIL</string>
+    <string name="settings_sfx_muted">CHIPTUNE-SFX: STUMM</string>
+    <string name="settings_sfx_active">CHIPTUNE-SFX: AKTIV</string>
+    <string name="settings_nickname_label">Spielername (LAN &amp; Online)</string>
+    <string name="settings_language_title">SPRACHE</string>
+    <string name="settings_language_system">System (Auto)</string>
+    <string name="settings_relay_title">REMOTE-RELAY SERVER (WEBSOCKET)</string>
+    <string name="settings_relay_desc">Optionale wss:// URL für Echtzeit-Matches über das Internet (OkHttp WebSocket). Leer lassen, wenn kein externer Relay betrieben wird.</string>
+    <string name="settings_relay_hint">z.B. %1$s</string>
+    <string name="settings_defaults_title">STANDARD-SPIELZEIT &amp; KI</string>
+    <string name="settings_ads_title">WERBUNG</string>
+    <string name="settings_ad_free_active">WERBEFREI AKTIV</string>
+    <string name="settings_remove_ads">WERBUNG ENTFERNEN</string>
+    <string name="settings_remove_ads_price">WERBUNG ENTFERNEN (%1$s)</string>
+    <string name="settings_purchase_loading">KAUF WIRD GELADEN...</string>
+    <string name="settings_restore_purchases">KÄUFE WIEDERHERSTELLEN</string>
+    <string name="settings_restoring_purchases">PRÜFE KÄUFE...</string>
+    <string name="settings_privacy_options">DATENSCHUTZ-EINSTELLUNGEN</string>
+    <string name="settings_ads_note">Entfernt Werbebanner und Unterbrechungen. Hallen- und Bandenlogos bleiben Teil des Spielfelds.</string>
+    <string name="settings_debug_remove_ads">Test: Werbung entfernt (Debug)</string>
+    <string name="settings_records_title">KARRIERE-REKORDE</string>
+    <string name="settings_rec_wc_titles">WM-Titel gewonnen</string>
+    <string name="settings_rec_matches_played">Spiele absolviert</string>
+    <string name="settings_rec_matches_won">Siege gesamt</string>
+    <string name="settings_rec_goals">Tore erzielt</string>
+    <string name="settings_rec_supershots">Superschüsse abgefeuert</string>
+    <string name="settings_rec_kos">Bodycheck-KOs verteilt</string>
+    <string name="settings_rec_penalty_wins">Penalty-Duelle gewonnen</string>
+    <string name="settings_reset_records">REKORDE ZURÜCKSETZEN</string>
+    <string name="settings_controls_title">STEUERUNG (TOUCH &amp; BLUETOOTH)</string>
+    <string name="settings_controls_body">• D-Pad / Linker Stick: Laufen &amp; Zielen\n• A: Pass / Spieler wechseln\n• B: Schuss (halten = laden) / Bodycheck-KO\n• S / X / R1: Superschuss (5 Schritte / Volley) oder Hoher Lupfer</string>
+    <string name="settings_info_title">INFO</string>
+    <string name="settings_info_ai_disclaimer">Dieses Spiel wird KI-unterstützt entwickelt (unter anderem mit Google AI Studio und Gemini). Konzept, Spielmechanik-Vorgaben, Balancing, Tests sowie die finale Prüfung aller Änderungen liegen beim Entwickler.</string>
+
+    <!-- 16 IFF Nations -->
+    <string name="team_swe">Schweden</string>
+    <string name="team_fin">Finnland</string>
+    <string name="team_cze">Tschechien</string>
+    <string name="team_lat">Lettland</string>
+    <string name="team_sui">Schweiz</string>
+    <string name="team_svk">Slowakei</string>
+    <string name="team_ger">Deutschland</string>
+    <string name="team_nor">Norwegen</string>
+    <string name="team_est">Estland</string>
+    <string name="team_den">Dänemark</string>
+    <string name="team_pol">Polen</string>
+    <string name="team_phi">Philippinen</string>
+    <string name="team_tha">Thailand</string>
+    <string name="team_aus">Australien</string>
+    <string name="team_can">Kanada</string>
+    <string name="team_slo">Slowenien</string>
+
+    <!-- 16 Team SuperShots -->
+    <string name="ss_meteor_beam_name">Meteor-Strahl</string>
+    <string name="ss_meteor_beam_desc">Gerade Rakete, schleudert den Goalie ins Tor</string>
+    <string name="ss_sisu_wave_name">Sisu-Welle</string>
+    <string name="ss_sisu_wave_desc">Schnelle S-Kurve mit spätem Haken</string>
+    <string name="ss_zorro_tornado_name">Zorro-Tornado</string>
+    <string name="ss_zorro_tornado_desc">Enge Aufwärtsspirale unter die Latte</string>
+    <string name="ss_baltic_zigzag_name">Ostsee-Zickzack</string>
+    <string name="ss_baltic_zigzag_desc">Harter Z-Kurs quer durch den Slot</string>
+    <string name="ss_alpine_hammer_name">Alpen-Hammer</string>
+    <string name="ss_alpine_hammer_desc">Steile Parabel, prallt auf und kippt hoch</string>
+    <string name="ss_tatra_phantom_name">Tatra-Phantom</string>
+    <string name="ss_tatra_phantom_desc">Drei flimmernde Ballkopien, eine trifft</string>
+    <string name="ss_board_pinball_name">Banden-Flipper</string>
+    <string name="ss_board_pinball_desc">Lädt über die Bande Tempo auf und lenkt ein</string>
+    <string name="ss_fjord_stop_name">Fjord-Stop</string>
+    <string name="ss_fjord_stop_desc">Stoppt kurz vor dem Goalie und knallt rein</string>
+    <string name="ss_baltic_hopper_name">Baltik-Hüpfer</string>
+    <string name="ss_baltic_hopper_desc">Hohe Flummi-Sprünge Richtung Tor</string>
+    <string name="ss_kattegat_curve_name">Kattegat-Drall</string>
+    <string name="ss_kattegat_curve_desc">Starke Bananenkurve ins lange Eck</string>
+    <string name="ss_wisla_drill_name">Wisla-Bohrer</string>
+    <string name="ss_wisla_drill_desc">Schraubt sich durch Verteidiger durch</string>
+    <string name="ss_typhoon_spin_name">Taifun-Kreisel</string>
+    <string name="ss_typhoon_spin_desc">Kreist kurz und zieht dann gerade ab</string>
+    <string name="ss_monsoon_drop_name">Monsun-Drop</string>
+    <string name="ss_monsoon_drop_desc">Flachschuss, taucht vor dem Tor steil ab</string>
+    <string name="ss_boomerang_name">Bumerang</string>
+    <string name="ss_boomerang_desc">Fliegt leicht vorbei und biegt zurück</string>
+    <string name="ss_timber_check_name">Timber-Check</string>
+    <string name="ss_timber_check_desc">Flachschuss mit breiter KO-Schockwelle</string>
+    <string name="ss_triglav_blip_name">Triglav-Blip</string>
+    <string name="ss_triglav_blip_desc">Zwei kurze Pixel-Teleports nach vorne</string>
+</resources>

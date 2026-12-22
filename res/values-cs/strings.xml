@@ -1,0 +1,339 @@
+<resources>
+    <!-- Čeština (Florbalová terminologie) -->
+
+    <!-- Common navigation & actions -->
+    <string name="common_back">Zpět</string>
+    <string name="common_continue">POKRAČOVAT</string>
+    <string name="common_menu">MENU</string>
+    <string name="common_rematch">ODVETA</string>
+    <string name="common_play">HRÁT</string>
+    <string name="common_new">NOVÝ</string>
+    <string name="common_save">ULOŽIT</string>
+    <string name="common_saved">ULOŽENO ✓</string>
+    <string name="common_switch">ZMĚNIT</string>
+    <string name="common_close">ZAVŘÍT</string>
+    <string name="common_leave">ODEJÍT</string>
+    <string name="common_search">HLEDAT</string>
+    <string name="common_join">PŘIPOJIT</string>
+    <string name="common_team">TÝM</string>
+    <string name="common_ready">PŘIPRAVEN</string>
+    <string name="common_ready_checked">PŘIPRAVEN ✓</string>
+    <string name="common_home">DOMÁCÍ</string>
+    <string name="common_away">HOSTÉ</string>
+    <string name="common_guest">HOST</string>
+    <string name="common_host">HOSTITEL</string>
+    <string name="common_pause">Pauza</string>
+    <string name="common_kickoff_cta">BULY!</string>
+
+    <!-- Start Screen -->
+    <string name="start_subtitle">8-BIT IFF WORLD ARCADE · 6 NA 6</string>
+    <string name="start_mute_enable">Zapnout zvuk</string>
+    <string name="start_mute_disable">Ztlumit zvuk</string>
+    <string name="start_preview_badge">16 TÝMŮ IFF · 16 SUPERSTŘEL</string>
+    <string name="start_stat_wc_titles">TITULY MS</string>
+    <string name="start_stat_wins">VÝHRY</string>
+    <string name="start_stat_goals">GÓLY</string>
+    <string name="start_stat_kos">KO</string>
+    <string name="start_partner_label">PARTNEŘI:</string>
+    <string name="start_open_sponsor_cd">Otevřít sponzora: %1$s</string>
+    <string name="start_menu_quick_match">RYCHLÝ ZÁPAS</string>
+    <string name="start_menu_wc_new">MISTROVSTVÍ SVĚTA (MS)</string>
+    <string name="start_menu_wc_continue">POKRAČOVAT V MS (16 TÝMŮ)</string>
+    <string name="start_menu_penalty_duel">NÁJEZDY (3 NA 3)</string>
+    <string name="start_menu_lan_wifi">WI-FI LAN</string>
+    <string name="start_menu_online">ONLINE</string>
+    <string name="start_menu_settings">REKORDY &amp; NASTAVENÍ</string>
+    <string name="start_remove_ads_link">Bez reklam ›</string>
+
+    <!-- Quick Match & Penalty Setup Screen -->
+    <string name="setup_title_quick">RYCHLÝ ZÁPAS (6 NA 6)</string>
+    <string name="setup_title_penalty">NÁJEZDY (3 NA 3)</string>
+    <string name="setup_subtitle_pick_home">Vyber svůj DOMÁCÍ tým (Modrá)</string>
+    <string name="setup_subtitle_pick_away">Vyber soupeře HOSTŮ (Červená)</string>
+    <string name="setup_tab_home">DOMÁCÍ: %1$s</string>
+    <string name="setup_tab_away">HOSTÉ: %1$s</string>
+    <string name="setup_iff_rank">Žebříček IFF #%1$d</string>
+    <string name="setup_world_rank">Světový žebříček #%1$d</string>
+    <string name="stat_speed">RYCHL.</string>
+    <string name="stat_shot">STŘELA</string>
+    <string name="stat_check">CHECK</string>
+    <string name="stat_ko_res">ODOLN.</string>
+    <string name="stat_goalie">BRANK.</string>
+    <string name="setup_supershot_label">SUPERSTŘELA: %1$s</string>
+    <string name="setup_kit_header">DRES %1$s (%2$s) · KONTROLA BAREV</string>
+    <string name="kit_choice_auto">Auto</string>
+    <string name="kit_choice_home">Domácí</string>
+    <string name="kit_choice_away">Hosté</string>
+    <string name="setup_surface_header">POVRCH: %1$s (%2$s)</string>
+    <string name="setup_surface_simple">POVRCH: %1$s</string>
+    <string name="setup_ai_difficulty">OBTÍŽNOST AI</string>
+    <string name="setup_difficulty">OBTÍŽNOST</string>
+    <string name="setup_match_duration">HRACÍ ČAS</string>
+
+    <!-- Surfaces -->
+    <string name="surface_parquet_name">Halové parkety</string>
+    <string name="surface_parquet_short">Parkety</string>
+    <string name="surface_parquet_desc">Rychlé, přesné, vyvážené</string>
+    <string name="surface_concrete_name">Betonové hřiště</string>
+    <string name="surface_concrete_short">Beton</string>
+    <string name="surface_concrete_desc">Nerovné, míček občas odskakuje</string>
+    <string name="surface_ice_name">Ledová plocha</string>
+    <string name="surface_ice_short">Led</string>
+    <string name="surface_ice_desc">Malé tření, dlouhý skluz</string>
+    <string name="surface_carpet_name">Kobercový povrch</string>
+    <string name="surface_carpet_short">Koberec</string>
+    <string name="surface_carpet_desc">Vysoké tření, tvrdé souboje</string>
+
+    <!-- Match durations & AI difficulty -->
+    <string name="duration_3x1">3 × 1 min</string>
+    <string name="duration_3x2">3 × 2 min</string>
+    <string name="duration_3x3">3 × 3 min</string>
+    <string name="difficulty_easy">Lehká</string>
+    <string name="difficulty_normal">Střední</string>
+    <string name="difficulty_hard">Profík</string>
+
+    <!-- World Cup Screen -->
+    <string name="wc_setup_title">MISTROVSTVÍ SVĚTA IFF</string>
+    <string name="wc_setup_subtitle">16 zemí · 4 skupiny (A–D) · Čtvrt-, semi-, bronz &amp; finále</string>
+    <string name="wc_start_button">SPUSTIT MS</string>
+    <string name="wc_hub_title">MS · %1$s</string>
+    <string name="wc_hub_subtitle">Tvůj tým: %1$s (%2$s)</string>
+    <string name="wc_tab_groups">SKUPINY</string>
+    <string name="wc_tab_bracket">PLAY-OFF</string>
+    <string name="wc_champion_banner">MISTR SVĚTA: %1$s!  2. %2$s · 3. %3$s</string>
+    <string name="wc_new_after_finish">NOVÉ MS</string>
+    <string name="wc_next_match_meta">· TY: %1$s (%2$s) · %3$s · %4$s</string>
+    <string name="wc_eliminated_prompt">%1$s vypadl. Simulovat zbývající zápasy play-off?</string>
+    <string name="wc_simulate_rest">SIMULOVAT ZBYTEK</string>
+    <string name="wc_group_title">SKUPINA %1$s</string>
+    <string name="wc_table_columns">Z   SK   B</string>
+    <string name="wc_ko_locked_title">PLAY-OFF ZAČÍNÁ PO SKUPINÁCH</string>
+    <string name="wc_ko_locked_desc">První 2 týmy z každé skupiny (A–D) postupují do čtvrtfinále.</string>
+    <string name="wc_col_qf">ČTVRTFINÁLE</string>
+    <string name="wc_col_sf">SEMIFINÁLE</string>
+    <string name="wc_col_medals">FINÁLE &amp; BRONZ</string>
+    <string name="wc_tbd">Otevřeno</string>
+    <string name="wc_stage_group">Skupiny</string>
+    <string name="wc_stage_qf">Čtvrtfinále</string>
+    <string name="wc_stage_sf">Semifinále</string>
+    <string name="wc_stage_medals">Boje o medaile</string>
+    <string name="wc_stage_finished">MS skončilo</string>
+    <string name="wc_fixture_group_day">Skupina %1$s · Kolo %2$d</string>
+    <string name="wc_fixture_qf">Čtvrtfinále %1$d</string>
+    <string name="wc_fixture_sf">Semifinále %1$d</string>
+    <string name="wc_fixture_bronze">Zápas o bronz</string>
+    <string name="wc_fixture_final">Finále MS</string>
+
+    <!-- Game Screen: Touch Controls, Pause & Summaries -->
+    <string name="ctrl_btn_shot">STŘELA</string>
+    <string name="ctrl_btn_steal">SEBER</string>
+    <string name="ctrl_btn_check">CHECK</string>
+    <string name="ctrl_btn_pass">PŘIHR</string>
+    <string name="ctrl_btn_switch">PŘEP</string>
+    <string name="ctrl_btn_super">SUPER!</string>
+    <string name="ctrl_btn_lob">LOB</string>
+
+    <string name="pause_title">HRA POZASTAVENA</string>
+    <string name="pause_controls_hint">Páčka: 360° pohyb  ·  A: Přihrávka / Přepnout hráče\nKrátké B (&lt;0.2s): Odebrání  ·  Držet B: Bodyček / Nabít střelu\nS: Lob / Superstřela  ·  Soupeřovo brankoviště = ZÓNA KO!</string>
+    <string name="pause_resume">POKRAČOVAT</string>
+    <string name="pause_sound_off">CHIPTUNE ZVUK: VYP (ZAPNOUT)</string>
+    <string name="pause_sound_on">CHIPTUNE ZVUK: ZAP (ZTLUMIT)</string>
+    <string name="pause_exit_match">OPUSTIT ZÁPAS</string>
+
+    <string name="summary_period_title">SHRNUTÍ %1$d. TŘETINY</string>
+    <string name="summary_period_sub">%1$d. TŘETINA: %2$d : %3$d  ·  VÝMĚNA STRAN</string>
+    <string name="summary_waiting_host">ČEKÁNÍ NA HOSTITELE PRO %1$d. TŘETINU...</string>
+    <string name="summary_next_period">POKRAČOVAT DO %1$d. TŘETINY</string>
+    <string name="summary_team_wins">%1$s VÍTĚZÍ!</string>
+    <string name="summary_draw">REMÍZA!</string>
+    <string name="summary_stat_shots">STŘELY</string>
+    <string name="summary_stat_saves">ZÁKROKY</string>
+    <string name="summary_stat_saves_mega">ZÁKROKY (MEGA)</string>
+    <string name="summary_stat_steals">ODEBRÁNÍ</string>
+    <string name="summary_stat_kos_combined">KO (CHECK/ZÓNA)</string>
+    <string name="summary_stat_bodycheck_kos">BODYČEK KO</string>
+    <string name="summary_stat_zone_kos">ZÓNA KO</string>
+    <string name="summary_stat_supershots">SUPERSTŘELY</string>
+    <string name="summary_stat_possession">DRŽENÍ MÍČKU</string>
+    <string name="summary_top_scorer_one">NEJLEPŠÍ STŘELEC: #%1$d %2$s (%3$s) · %4$d GÓL</string>
+    <string name="summary_top_scorer_many">NEJLEPŠÍ STŘELEC: #%1$d %2$s (%3$s) · %4$d GÓLŮ</string>
+
+    <!-- In-Game Pixel Canvas Banners & Popups -->
+    <string name="game_banner_faceoff">BULY!</string>
+    <string name="game_banner_goal_team">GÓL! %1$s!</string>
+    <string name="game_banner_goal">GÓL!</string>
+    <string name="game_banner_mega_save">MEGA ZÁKROK!</string>
+    <string name="game_banner_saved">CHYCENO!</string>
+    <string name="game_banner_period">%1$d. TŘETINA</string>
+    <string name="game_banner_period_sub">VÝMĚNA STRAN! · %1$d SUPERSTŘELY</string>
+    <string name="game_banner_period_end">KONEC %1$d. TŘETINY</string>
+    <string name="game_banner_full_time">KONEC!</string>
+    <string name="game_popup_zone_ko">ZÓNA KO!</string>
+    <string name="game_banner_shooter_ready">STŘELEC PŘIPRAVEN</string>
+    <string name="game_banner_penalty_sub">NÁJEZD %1$d/3 · %2$s</string>
+    <string name="game_penalty_hint_ai">%1$s STŘÍLÍ!</string>
+    <string name="game_penalty_hint_you_shoot">TY (%1$s) STŘÍLÍŠ!</string>
+    <string name="game_penalty_hint_you_goalie">JSI V BRÁNĚ · %1$s ÚTOČÍ!</string>
+    <string name="game_banner_penalty_goal">GÓL!</string>
+    <string name="game_banner_penalty_miss">VEDLE!</string>
+    <string name="game_banner_penalty_violation">PŘEŠLAP</string>
+    <string name="game_banner_penalty_crease_sub">VSTUP DO BRANKOVIŠTĚ · %1$s %2$d : %3$d %4$s</string>
+    <string name="game_banner_team_wins">%1$s VÍTĚZÍ!</string>
+    <string name="game_banner_penalty_duel_score">NÁJEZDY %1$d : %2$d</string>
+    <string name="game_hud_pen_round">NÁJ %1$d/3</string>
+    <string name="game_hud_period_prefix">T%1$d</string>
+    <string name="game_hud_ot">PR</string>
+    <string name="game_hud_sec_suffix">%1$dS</string>
+
+    <!-- Local Wi-Fi LAN Lobby -->
+    <string name="lan_title">LOKÁLNÍ WI-FI MULTIPLAYER (OFFLINE)</string>
+    <string name="lan_subtitle">TCP lobby + UDP 25Hz snímky · NSD auto-vyhledávání &amp; Hotspot IP:Port</string>
+    <string name="lan_mode_host">HOSTIT (P1)</string>
+    <string name="lan_mode_join">PŘIPOJIT (P2)</string>
+    <string name="lan_host_panel_title">WI-FI / HOTSPOT HOSTITEL</string>
+    <string name="lan_your_ip">Tvá lokální IP: %1$s</string>
+    <string name="lan_port_code">4místný kód portu: %1$d</string>
+    <string name="lan_host_active">HOSTITEL AKTIVNÍ (RESTART)</string>
+    <string name="lan_host_start">SPUSTIT WI-FI HOSTITELE</string>
+    <string name="lan_found_hosts">NALEZENÍ WI-FI HOSTITELÉ (NSD)</string>
+    <string name="lan_no_hosts_hint">Zatím žádný hostitel přes NSD. U mobilního hotspotu zadej IP a 4místný port níže.</string>
+    <string name="lan_manual_join_title">RUČNÍ PŘIPOJENÍ PŘES HOTSPOT</string>
+    <string name="lan_host_ip_label">IP hostitele</string>
+    <string name="lan_port_label">Port</string>
+    <string name="lan_connect_ip_port">PŘIPOJIT PŘES IP &amp; PORT</string>
+    <string name="lan_status_idle">Stav: Připraveno</string>
+    <string name="lan_status_listening">Stav: Čekání na spoluhráče na Wi-Fi...</string>
+    <string name="lan_status_connecting">Stav: Připojování...</string>
+    <string name="lan_status_connected">Připojeno k %1$s!</string>
+    <string name="lan_status_error">Chyba: %1$s</string>
+    <string name="lan_teams_ready_title">TÝMY &amp; PŘIPRAVENOST</string>
+    <string name="lan_host_team_label">HOSTITEL: %1$s</string>
+    <string name="lan_guest_team_label">HOST: %1$s</string>
+    <string name="lan_ready_cta">JSEM PŘIPRAVEN</string>
+
+    <!-- Online Lobby -->
+    <string name="online_auth_title">ONLINE LOBBY (INTERNET)</string>
+    <string name="online_auth_subtitle">Přihlášení Google pro 6místné kódy místností Firebase</string>
+    <string name="online_sign_in_heading">PŘIHLÁSIT PŘES GOOGLE</string>
+    <string name="online_sign_in_desc">Pro online kódy místností (výběr týmu a připravenost přes Firebase Firestore) je vyžadováno bezpečné přihlášení Google. Lokální hra a Wi-Fi LAN fungují kdykoliv bez přihlášení.</string>
+    <string name="online_signing_in">Přihlašování...</string>
+    <string name="online_sign_in_button">PŘIHLÁSIT PŘES GOOGLE</string>
+    <string name="online_lobby_title">ONLINE LOBBY (FIREBASE)</string>
+    <string name="online_lobby_subtitle">Přihlášen jako %1$s · 6místný kód místnosti</string>
+    <string name="online_sign_out">ODHLÁSIT</string>
+    <string name="online_create_room_title">VYTVOŘIT NOVOU MÍSTNOST</string>
+    <string name="online_create_room_desc">Vygeneruje 6místný kód místnosti ve Firestore. Sdílej kód se soupeřem.</string>
+    <string name="online_create_room_button">VYTVOŘIT KÓD MÍSTNOSTI</string>
+    <string name="online_join_room_title">PŘIPOJIT SE KÓDEM</string>
+    <string name="online_room_code_input_label">6místný kód</string>
+    <string name="online_room_code_label">KÓD MÍSTNOSTI</string>
+    <string name="online_host_slot">HOSTITEL: %1$s (%2$s)</string>
+    <string name="online_guest_slot">HOST: %1$s (%2$s)</string>
+    <string name="online_picking_team">Vybírá tým...</string>
+    <string name="online_waiting_guest">Čekání na hosta...</string>
+    <string name="online_start_match">SPUSTIT ZÁPAS</string>
+    <string name="online_relay_status_title">STAV REAL-TIME RELAY</string>
+    <string name="online_relay_connected">WebSocket relay připojen (%1$s). Online zápas připraven!</string>
+    <string name="online_relay_connecting">Připojování k WebSocket relay (%1$s)...</string>
+    <string name="online_relay_unconfigured">WebSocket relay není nastaven. Firestore lobby (kód, tým, připravenost) funguje živě – pro 60 Hz zápas přes internet zadej wss:// URL v Nastavení.</string>
+    <string name="online_relay_error">Relay nedostupný: %1$s. Zkontroluj URL serveru v Nastavení.</string>
+    <string name="online_relay_none">Žádný relay server není zadán.</string>
+    <string name="online_relay_ready">Relay připraven: %1$s</string>
+    <string name="online_relay_unconfigured_short">Relay server není nastaven (viz Nastavení).</string>
+    <string name="online_configure_relay">NASTAVIT RELAY URL</string>
+    <string name="online_arch_note_title">POZNÁMKA K ARCHITEKTUŘE</string>
+    <string name="online_arch_note_body">• Lobby &amp; kódy: Živě přes Firebase Firestore.\n• Fyzika zápasu: Řízená hostitelem (60 Hz hostitel, 25 Hz snímky).\n• Bez internetu? Použij Wi-Fi LAN přímo bez serveru!</string>
+    <string name="online_error_room_closed">Místnost %1$s byla uzavřena hostitelem.</string>
+    <string name="online_error_lobby_conn">Chyba připojení k lobby</string>
+    <string name="online_error_create_failed">Místnost se nepodařilo vytvořit.</string>
+    <string name="online_error_join_failed">Připojení k místnosti selhalo.</string>
+
+    <!-- Settings & Records Screen -->
+    <string name="settings_title">REKORDY &amp; NASTAVENÍ</string>
+    <string name="settings_subtitle">Uloženo lokálně (DataStore) · Bluetooth ovladač je rozpoznán automaticky</string>
+    <string name="settings_audio_profile">ZVUK &amp; PROFIL</string>
+    <string name="settings_sfx_muted">CHIPTUNE ZVUKY: ZTLUMENO</string>
+    <string name="settings_sfx_active">CHIPTUNE ZVUKY: ZAPNUTO</string>
+    <string name="settings_nickname_label">Jméno hráče (LAN &amp; Online)</string>
+    <string name="settings_language_title">JAZYK</string>
+    <string name="settings_language_system">Systém (Auto)</string>
+    <string name="settings_relay_title">VZDÁLENÝ RELAY SERVER (WEBSOCKET)</string>
+    <string name="settings_relay_desc">Volitelná wss:// URL pro real-time zápasy přes internet (OkHttp WebSocket). Ponech prázdné, pokud nepoužíváš externí relay.</string>
+    <string name="settings_relay_hint">např. %1$s</string>
+    <string name="settings_defaults_title">VÝCHOZÍ ČAS &amp; AI</string>
+    <string name="settings_ads_title">REKLAMY</string>
+    <string name="settings_ad_free_active">BEZ REKLAM AKTIVNÍ</string>
+    <string name="settings_remove_ads">ODSTRANIT REKLAMY</string>
+    <string name="settings_remove_ads_price">ODSTRANIT REKLAMY (%1$s)</string>
+    <string name="settings_purchase_loading">NAČÍTÁNÍ NÁKUPU...</string>
+    <string name="settings_restore_purchases">OBNOVIT NÁKUPY</string>
+    <string name="settings_restoring_purchases">OVĚŘOVÁNÍ NÁKUPŮ...</string>
+    <string name="settings_privacy_options">NASTAVENÍ SOUKROMÍ</string>
+    <string name="settings_ads_note">Odstraní reklamní bannery a přestávkové reklamy. Loga v hale a na mantinelech zůstávají součástí hřiště.</string>
+    <string name="settings_debug_remove_ads">Test: Reklamy odstraněny (Debug)</string>
+    <string name="settings_records_title">KARIÉRNÍ REKORDY</string>
+    <string name="settings_rec_wc_titles">Vyhrané tituly MS</string>
+    <string name="settings_rec_matches_played">Odehrané zápasy</string>
+    <string name="settings_rec_matches_won">Celkem výher</string>
+    <string name="settings_rec_goals">Vstřelené góly</string>
+    <string name="settings_rec_supershots">Vypálené superstřely</string>
+    <string name="settings_rec_kos">Rozdané bodyček KO</string>
+    <string name="settings_rec_penalty_wins">Vyhrané nájezdy</string>
+    <string name="settings_reset_records">VYNULOVAT REKORDY</string>
+    <string name="settings_controls_title">OVLÁDÁNÍ (DOTYK &amp; BLUETOOTH)</string>
+    <string name="settings_controls_body">• D-Pad / Levá páčka: Pohyb &amp; míření\n• A: Přihrávka / Přepnout hráče\n• B: Střela (držet = nabít) / Bodyček KO\n• S / X / R1: Superstřela (5 kroků / z první) nebo vysoký lob</string>
+    <string name="settings_info_title">INFO</string>
+    <string name="settings_info_ai_disclaimer">Tato hra vzniká s podporou AI (mimo jiné Google AI Studio a Gemini). Koncept, zadání herních mechanik, vyvážení, testování i finální kontrola všech změn jsou plně v rukou vývojáře.</string>
+
+    <!-- 16 IFF Nations -->
+    <string name="team_swe">Švédsko</string>
+    <string name="team_fin">Finsko</string>
+    <string name="team_cze">Česko</string>
+    <string name="team_lat">Lotyšsko</string>
+    <string name="team_sui">Švýcarsko</string>
+    <string name="team_svk">Slovensko</string>
+    <string name="team_ger">Německo</string>
+    <string name="team_nor">Norsko</string>
+    <string name="team_est">Estonsko</string>
+    <string name="team_den">Dánsko</string>
+    <string name="team_pol">Polsko</string>
+    <string name="team_phi">Filipíny</string>
+    <string name="team_tha">Thajsko</string>
+    <string name="team_aus">Austrálie</string>
+    <string name="team_can">Kanada</string>
+    <string name="team_slo">Slovinsko</string>
+
+    <!-- 16 Team SuperShots -->
+    <string name="ss_meteor_beam_name">Meteorický paprsek</string>
+    <string name="ss_meteor_beam_desc">Přímá raketa, která smete brankáře do sítě</string>
+    <string name="ss_sisu_wave_name">Vlna Sisu</string>
+    <string name="ss_sisu_wave_desc">Rychlá S-křivka s ostrým pozdním háčkem</string>
+    <string name="ss_zorro_tornado_name">Zorro tornádo</string>
+    <string name="ss_zorro_tornado_desc">Úzká stoupající spirála přímo pod břevno</string>
+    <string name="ss_baltic_zigzag_name">Baltský cikcak</string>
+    <string name="ss_baltic_zigzag_desc">Ostré Z-kličky napříč slotem</string>
+    <string name="ss_alpine_hammer_name">Alpské kladivo</string>
+    <string name="ss_alpine_hammer_desc">Strmý oblouk, odrazí se od země a stoupá</string>
+    <string name="ss_tatra_phantom_name">Tatranský fantom</string>
+    <string name="ss_tatra_phantom_desc">Tři mihotavé míčky, jeden zamíří do sítě</string>
+    <string name="ss_board_pinball_name">Mantinelový pinball</string>
+    <string name="ss_board_pinball_desc">Nabere rychlost od mantinelu a stočí se do brány</string>
+    <string name="ss_fjord_stop_name">Fjord stop</string>
+    <string name="ss_fjord_stop_desc">Zastaví se před brankářem a pak vypálí dovnitř</string>
+    <string name="ss_baltic_hopper_name">Baltský skokan</string>
+    <string name="ss_baltic_hopper_desc">Vysoké hopíkové skoky přímo k bráně</string>
+    <string name="ss_kattegat_curve_name">Kattegatský falš</string>
+    <string name="ss_kattegat_curve_desc">Silná banánová zatáčka do vzdáleného rohu</string>
+    <string name="ss_wisla_drill_name">Vrták Visla</string>
+    <string name="ss_wisla_drill_desc">Provrtá se přímo skrz obránce k bráně</string>
+    <string name="ss_typhoon_spin_name">Tajfunová rotace</string>
+    <string name="ss_typhoon_spin_desc">Krátce zakrouží a pak vystřelí přímo</string>
+    <string name="ss_monsoon_drop_name">Monzunový pád</string>
+    <string name="ss_monsoon_drop_desc">Nízká střela, která před brankovištěm prudce klesne</string>
+    <string name="ss_boomerang_name">Bumerang</string>
+    <string name="ss_boomerang_desc">Letí lehce mimo a vrátí se zpět do brány</string>
+    <string name="ss_timber_check_name">Dřevěný check</string>
+    <string name="ss_timber_check_desc">Přízemní dělovka se širokou KO vlnou</string>
+    <string name="ss_triglav_blip_name">Triglavský skok</string>
+    <string name="ss_triglav_blip_desc">Dva ostré pixelové teleporty vpřed</string>
+</resources>
