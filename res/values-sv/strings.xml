@@ -356,6 +356,10 @@
     <string name="settings_nickname_label">Spelarnamn (LAN &amp; Online)</string>
     <string name="settings_language_title">SPRÅK</string>
     <string name="settings_language_system">System (Auto)</string>
+    <!-- Max ~90 chars -->
+    <string name="settings_translate_hint">Found a typo or want another language? Help translate on Crowdin.</string>
+    <!-- Max ~22 chars -->
+    <string name="settings_translate_cta">HELP ON CROWDIN</string>
     <string name="settings_relay_title">FJÄRR-RELAYSERVER (WEBSOCKET)</string>
     <string name="settings_relay_desc">Valfri wss://-URL för realtidsmatcher över internet (OkHttp WebSocket). Lämna tomt om ingen extern relay körs.</string>
     <string name="settings_relay_hint">t.ex. %1$s</string>
@@ -383,6 +387,10 @@
     <string name="settings_controls_body">• Styrkors / Vänster spak: Spring &amp; sikta\n• A: Pass / Byt spelare\n• B: Skott (håll = ladda) / Tackling-KO\n• S / X / R1: Superskott (5 steg / direktskott) eller hög lobb</string>
     <string name="settings_info_title">INFO</string>
     <string name="settings_info_ai_disclaimer">Detta spel utvecklas med AI-stöd (bland annat Google AI Studio och Gemini). Koncept, spelmekanik, balansering, tester och slutlig granskning av alla ändringar ligger hos utvecklaren.</string>
+    <!-- Max ~220 chars -->
+    <string name="settings_sponsor_hint">Interested in a rink board or floor slot? Pixel sizes, open slots, and details are on our sponsor page. Arena slots are independent of AdMob and stay visible even with ad-free.</string>
+    <!-- Max ~22 chars -->
+    <string name="settings_sponsor_cta">INFO &amp; BOOKING</string>
     <!-- 16 IFF Nations -->
     <string name="team_swe">Sverige</string>
     <string name="team_fin">Finland</string>
