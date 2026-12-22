@@ -356,6 +356,10 @@
     <string name="settings_nickname_label">Pelaajanimi (LAN &amp; Online)</string>
     <string name="settings_language_title">KIELI</string>
     <string name="settings_language_system">Järjestelmä (Auto)</string>
+    <!-- Max ~90 chars -->
+    <string name="settings_translate_hint">Found a typo or want another language? Help translate on Crowdin.</string>
+    <!-- Max ~22 chars -->
+    <string name="settings_translate_cta">HELP ON CROWDIN</string>
     <string name="settings_relay_title">ETÄ-RELAYPALVELIN (WEBSOCKET)</string>
     <string name="settings_relay_desc">Valinnainen wss://-osoite reaaliaikaisiin verkko-otteluihin (OkHttp WebSocket). Jätä tyhjäksi, jos et käytä ulkoista relayta.</string>
     <string name="settings_relay_hint">esim. %1$s</string>
@@ -383,6 +387,10 @@
     <string name="settings_controls_body">• Ristiohjain / Vasen sauva: Liiku &amp; tähtää\n• A: Syöttö / Vaihda pelaajaa\n• B: Laukaus (pohjassa = lataa) / Taklaus-KO\n• S / X / R1: Superlaukaus (5 askelta / suoraan syötöstä) tai korkea nosto</string>
     <string name="settings_info_title">TIETOA</string>
     <string name="settings_info_ai_disclaimer">Tätä peliä kehitetään tekoälyn avustuksella (mm. Google AI Studio ja Gemini). Konsepti, pelimekaniikat, tasapainotus, testaus sekä kaikkien muutosten lopullinen tarkistus ovat kehittäjän vastuulla.</string>
+    <!-- Max ~220 chars -->
+    <string name="settings_sponsor_hint">Interested in a rink board or floor slot? Pixel sizes, open slots, and details are on our sponsor page. Arena slots are independent of AdMob and stay visible even with ad-free.</string>
+    <!-- Max ~22 chars -->
+    <string name="settings_sponsor_cta">INFO &amp; BOOKING</string>
     <!-- 16 IFF Nations -->
     <string name="team_swe">Ruotsi</string>
     <string name="team_fin">Suomi</string>
