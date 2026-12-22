@@ -1,339 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Suomi (Salibandy-terminologia) -->
-
+    <!-- Brand & technical non-translatable entries -->
     <!-- Common navigation & actions -->
-    <string name="common_back">Takaisin</string>
-    <string name="common_continue">JATKA</string>
-    <string name="common_menu">VALIKKO</string>
-    <string name="common_rematch">UUSINTA</string>
-    <string name="common_play">PELAA</string>
-    <string name="common_new">UUSI</string>
-    <string name="common_save">TALLENNA</string>
-    <string name="common_saved">TALLENNETTU ✓</string>
-    <string name="common_switch">VAIHDA</string>
-    <string name="common_close">SULJE</string>
-    <string name="common_leave">POISTU</string>
-    <string name="common_search">HAE</string>
-    <string name="common_join">LIITY</string>
-    <string name="common_team">JOUKKUE</string>
-    <string name="common_ready">VALMIS</string>
-    <string name="common_ready_checked">VALMIS ✓</string>
-    <string name="common_home">KOTI</string>
-    <string name="common_away">VIERAS</string>
-    <string name="common_guest">VIERAS</string>
-    <string name="common_host">ISÄNTÄ</string>
-    <string name="common_pause">Tauko</string>
-    <string name="common_kickoff_cta">ALOITUS!</string>
-
+    <!-- Max ~10 chars -->
+    <string name="common_back">Back</string>
+    <!-- Max ~10 chars -->
+    <string name="common_continue">CONTINUE</string>
+    <!-- Max ~10 chars -->
+    <string name="common_menu">MENU</string>
+    <!-- Max ~10 chars -->
+    <string name="common_rematch">REMATCH</string>
+    <!-- Max ~10 chars -->
+    <string name="common_play">PLAY</string>
+    <!-- Max ~10 chars -->
+    <string name="common_new">NEW</string>
+    <!-- Max ~10 chars -->
+    <string name="common_save">SAVE</string>
+    <!-- Max ~12 chars -->
+    <string name="common_saved">SAVED ✓</string>
+    <!-- Max ~12 chars -->
+    <string name="common_switch">SWITCH</string>
+    <!-- Max ~12 chars -->
+    <string name="common_close">CLOSE</string>
+    <!-- Max ~12 chars -->
+    <string name="common_leave">LEAVE</string>
+    <!-- Max ~10 chars -->
+    <string name="common_search">SCAN</string>
+    <!-- Max ~12 chars -->
+    <string name="common_join">JOIN</string>
+    <!-- Max ~10 chars -->
+    <string name="common_team">TEAM</string>
+    <!-- Max ~10 chars -->
+    <string name="common_ready">READY</string>
+    <!-- Max ~12 chars -->
+    <string name="common_ready_checked">READY ✓</string>
+    <!-- Max ~10 chars -->
+    <string name="common_home">HOME</string>
+    <!-- Max ~10 chars -->
+    <string name="common_away">AWAY</string>
+    <!-- Max ~10 chars -->
+    <string name="common_guest">GUEST</string>
+    <!-- Max ~10 chars -->
+    <string name="common_host">HOST</string>
+    <!-- Max ~10 chars -->
+    <string name="common_pause">Pause</string>
+    <!-- Max ~14 chars -->
+    <string name="common_kickoff_cta">FACE-OFF!</string>
     <!-- Start Screen -->
     <string name="start_subtitle">8-BIT IFF WORLD ARCADE · 6 VS 6</string>
-    <string name="start_mute_enable">Äänet päälle</string>
-    <string name="start_mute_disable">Mykistä äänet</string>
-    <string name="start_preview_badge">16 IFF-MAATA · 16 SUPERLAUKAUSTA</string>
-    <string name="start_stat_wc_titles">MM-KULLAT</string>
-    <string name="start_stat_wins">VOITOT</string>
-    <string name="start_stat_goals">MAALIT</string>
-    <string name="start_stat_kos">KO:T</string>
-    <string name="start_partner_label">KUMPPANIT:</string>
-    <string name="start_open_sponsor_cd">Avaa sponsori: %1$s</string>
-    <string name="start_menu_quick_match">PIKAOTTELU</string>
-    <string name="start_menu_wc_new">MM-TURNAUS (16 MAATA)</string>
-    <string name="start_menu_wc_continue">JATKA MM-TURNAUSTA</string>
-    <string name="start_menu_penalty_duel">RANKKARIKISA (3 VS 3)</string>
+    <string name="start_mute_enable">Enable sound</string>
+    <string name="start_mute_disable">Mute sound</string>
+    <!-- Max ~32 chars -->
+    <string name="start_preview_badge">16 IFF TEAMS · 16 SUPERSHOTS</string>
+    <!-- Max ~10 chars -->
+    <string name="start_stat_wc_titles">WC TITLES</string>
+    <!-- Max ~10 chars -->
+    <string name="start_stat_wins">WINS</string>
+    <!-- Max ~10 chars -->
+    <string name="start_stat_goals">GOALS</string>
+    <!-- Max ~8 chars -->
+    <string name="start_stat_kos">KOs</string>
+    <!-- Max ~10 chars -->
+    <string name="start_partner_label">PARTNERS:</string>
+    <string name="start_open_sponsor_cd">Open sponsor: %1$s</string>
+    <!-- Max ~22 chars -->
+    <string name="start_menu_quick_match">QUICK MATCH</string>
+    <!-- Max ~26 chars -->
+    <string name="start_menu_wc_new">WORLD CHAMPIONSHIP (WC)</string>
+    <!-- Max ~26 chars -->
+    <string name="start_menu_wc_continue">CONTINUE WC (16 TEAMS)</string>
+    <!-- Max ~24 chars -->
+    <string name="start_menu_penalty_duel">PENALTY DUEL (3 VS 3)</string>
+    <!-- Max ~12 chars -->
     <string name="start_menu_lan_wifi">WI-FI LAN</string>
-    <string name="start_menu_online">VERKKOPELI</string>
-    <string name="start_menu_settings">ENNÄTYKSET &amp; ASETUKSET</string>
-    <string name="start_remove_ads_link">Ilman mainoksia ›</string>
-
+    <!-- Max ~12 chars -->
+    <string name="start_menu_online">ONLINE</string>
+    <!-- Max ~26 chars -->
+    <string name="start_menu_settings">RECORDS &amp; SETTINGS</string>
+    <!-- Max ~16 chars -->
+    <string name="start_remove_ads_link">Ad-Free ›</string>
     <!-- Quick Match & Penalty Setup Screen -->
-    <string name="setup_title_quick">PIKAOTTELU (6 VS 6)</string>
-    <string name="setup_title_penalty">RANKKARIKISA (3 VS 3)</string>
-    <string name="setup_subtitle_pick_home">Valitse KOTI-joukkue (Sininen)</string>
-    <string name="setup_subtitle_pick_away">Valitse VIERAS-vastustaja (Punainen)</string>
-    <string name="setup_tab_home">KOTI: %1$s</string>
-    <string name="setup_tab_away">VIERAS: %1$s</string>
-    <string name="setup_iff_rank">IFF-ranking #%1$d</string>
-    <string name="setup_world_rank">Maailmanranking #%1$d</string>
-    <string name="stat_speed">NOPEUS</string>
-    <string name="stat_shot">LAUKAUS</string>
-    <string name="stat_check">TAKLAUS</string>
-    <string name="stat_ko_res">KESTÄV.</string>
-    <string name="stat_goalie">MAALIV.</string>
-    <string name="setup_supershot_label">SUPERLAUKAUS: %1$s</string>
-    <string name="setup_kit_header">PELIPAITA %1$s (%2$s) · VÄRITARKISTUS</string>
+    <string name="setup_title_quick">QUICK MATCH (6 VS 6)</string>
+    <string name="setup_title_penalty">PENALTY DUEL (3 VS 3)</string>
+    <string name="setup_subtitle_pick_home">Pick your HOME team (Blue)</string>
+    <string name="setup_subtitle_pick_away">Pick the AWAY opponent (Red)</string>
+    <!-- Max ~12 chars -->
+    <string name="setup_tab_home">HOME: %1$s</string>
+    <!-- Max ~12 chars -->
+    <string name="setup_tab_away">AWAY: %1$s</string>
+    <string name="setup_iff_rank">IFF World Rank #%1$d</string>
+    <string name="setup_world_rank">World Rank #%1$d</string>
+    <!-- Max ~8 chars -->
+    <string name="stat_speed">SPEED</string>
+    <!-- Max ~8 chars -->
+    <string name="stat_shot">SHOT</string>
+    <!-- Max ~8 chars -->
+    <string name="stat_check">CHECK</string>
+    <!-- Max ~8 chars -->
+    <string name="stat_ko_res">KO-RES</string>
+    <!-- Max ~8 chars -->
+    <string name="stat_goalie">GOALIE</string>
+    <string name="setup_supershot_label">SUPERSHOT: %1$s</string>
+    <string name="setup_kit_header">KIT %1$s (%2$s) · CONTRAST CHECK ON</string>
+    <!-- Max ~10 chars -->
     <string name="kit_choice_auto">Auto</string>
-    <string name="kit_choice_home">Koti</string>
-    <string name="kit_choice_away">Vieras</string>
-    <string name="setup_surface_header">ALUSTA: %1$s (%2$s)</string>
-    <string name="setup_surface_simple">ALUSTA: %1$s</string>
-    <string name="setup_ai_difficulty">TEKOÄLYN TASO</string>
-    <string name="setup_difficulty">VAIKEUSTASO</string>
-    <string name="setup_match_duration">PELIAIKA</string>
-
+    <!-- Max ~10 chars -->
+    <string name="kit_choice_home">Home</string>
+    <!-- Max ~10 chars -->
+    <string name="kit_choice_away">Away</string>
+    <string name="setup_surface_header">SURFACE: %1$s (%2$s)</string>
+    <string name="setup_surface_simple">SURFACE: %1$s</string>
+    <string name="setup_ai_difficulty">AI DIFFICULTY</string>
+    <string name="setup_difficulty">DIFFICULTY</string>
+    <string name="setup_match_duration">MATCH TIME</string>
     <!-- Surfaces -->
-    <string name="surface_parquet_name">Halliparketti</string>
-    <string name="surface_parquet_short">Parket</string>
-    <string name="surface_parquet_desc">Nopea, tarkka, tasapainoinen</string>
-    <string name="surface_concrete_name">Betonikenttä</string>
-    <string name="surface_concrete_short">Betoni</string>
-    <string name="surface_concrete_desc">Epätasainen, pallo pomppii yllättäen</string>
-    <string name="surface_ice_name">Jääkenttä</string>
-    <string name="surface_ice_short">Jää</string>
-    <string name="surface_ice_desc">Vähän kitkaa, pitkät liu\'ut</string>
-    <string name="surface_carpet_name">Mattolattia</string>
-    <string name="surface_carpet_short">Matto</string>
-    <string name="surface_carpet_desc">Suuri kitka, kovat kaksinkamppailut</string>
-
+    <string name="surface_parquet_name">Indoor Parquet</string>
+    <!-- Max ~8 chars -->
+    <string name="surface_parquet_short">Parquet</string>
+    <string name="surface_parquet_desc">Fast, precise, balanced</string>
+    <string name="surface_concrete_name">Concrete Court</string>
+    <!-- Max ~8 chars -->
+    <string name="surface_concrete_short">Concret</string>
+    <string name="surface_concrete_desc">Uneven, ball bounces unpredictably</string>
+    <string name="surface_ice_name">Ice Rink</string>
+    <!-- Max ~8 chars -->
+    <string name="surface_ice_short">Ice</string>
+    <string name="surface_ice_desc">Low friction, long glide paths</string>
+    <string name="surface_carpet_name">Carpet Floor</string>
+    <!-- Max ~8 chars -->
+    <string name="surface_carpet_short">Carpet</string>
+    <string name="surface_carpet_desc">High friction, tough duels</string>
     <!-- Match durations & AI difficulty -->
-    <string name="duration_3x1">3 × 1 min</string>
-    <string name="duration_3x2">3 × 2 min</string>
-    <string name="duration_3x3">3 × 3 min</string>
-    <string name="difficulty_easy">Helppo</string>
-    <string name="difficulty_normal">Keski</string>
-    <string name="difficulty_hard">Ammatt.</string>
-
+    <!-- Max ~12 chars -->
+    <string name="duration_3x1">3 × 1 Min</string>
+    <!-- Max ~12 chars -->
+    <string name="duration_3x2">3 × 2 Min</string>
+    <!-- Max ~12 chars -->
+    <string name="duration_3x3">3 × 3 Min</string>
+    <!-- Max ~10 chars -->
+    <string name="difficulty_easy">Easy</string>
+    <!-- Max ~10 chars -->
+    <string name="difficulty_normal">Medium</string>
+    <!-- Max ~10 chars -->
+    <string name="difficulty_hard">Pro</string>
     <!-- World Cup Screen -->
-    <string name="wc_setup_title">IFF MM-TURNAUS</string>
-    <string name="wc_setup_subtitle">16 maata · 4 lohkoa (A–D) · Puolivälierät, välierät, pronssi &amp; finaali</string>
-    <string name="wc_start_button">ALOITA MM</string>
-    <string name="wc_hub_title">MM · %1$s</string>
-    <string name="wc_hub_subtitle">Oma joukkue: %1$s (%2$s)</string>
-    <string name="wc_tab_groups">LOHKOT</string>
-    <string name="wc_tab_bracket">PUDOTUSP.</string>
-    <string name="wc_champion_banner">MAAILMANMESTARI: %1$s!  2. %2$s · 3. %3$s</string>
-    <string name="wc_new_after_finish">UUSI MM</string>
-    <string name="wc_next_match_meta">· SINÄ: %1$s (%2$s) · %3$s · %4$s</string>
-    <string name="wc_eliminated_prompt">%1$s putosi jatkosta. Simuloidaanko loput pudotuspelit?</string>
-    <string name="wc_simulate_rest">SIMULOI LOPUT</string>
-    <string name="wc_group_title">LOHKO %1$s</string>
-    <string name="wc_table_columns">O   ME   P</string>
-    <string name="wc_ko_locked_title">PUDOTUSPELIT ALKAVAT LOHKOVAIHEEN JÄLKEEN</string>
-    <string name="wc_ko_locked_desc">Jokaisen lohkon (A–D) 2 parasta etenee puolivälieriin.</string>
-    <string name="wc_col_qf">PUOLIVÄLIERÄT</string>
-    <string name="wc_col_sf">VÄLIERÄT</string>
-    <string name="wc_col_medals">FINAALI &amp; PRONSSI</string>
-    <string name="wc_tbd">Avoin</string>
-    <string name="wc_stage_group">Lohkovaihe</string>
-    <string name="wc_stage_qf">Puolivälierät</string>
-    <string name="wc_stage_sf">Välierät</string>
-    <string name="wc_stage_medals">Mitalipelit</string>
-    <string name="wc_stage_finished">MM päättyi</string>
-    <string name="wc_fixture_group_day">Lohko %1$s · Kierros %2$d</string>
-    <string name="wc_fixture_qf">Puolivälierä %1$d</string>
-    <string name="wc_fixture_sf">Välierä %1$d</string>
-    <string name="wc_fixture_bronze">Pronssiottelu</string>
-    <string name="wc_fixture_final">MM-finaali</string>
-
+    <string name="wc_setup_title">IFF WORLD CHAMPIONSHIP</string>
+    <string name="wc_setup_subtitle">16 Nations · 4 Groups (A–D) · Quarter-, Semi-, Bronze &amp; Final</string>
+    <!-- Max ~14 chars -->
+    <string name="wc_start_button">START WC</string>
+    <string name="wc_hub_title">WC · %1$s</string>
+    <string name="wc_hub_subtitle">Your team: %1$s (%2$s)</string>
+    <!-- Max ~10 chars -->
+    <string name="wc_tab_groups">GROUPS</string>
+    <!-- Max ~10 chars -->
+    <string name="wc_tab_bracket">BRACKET</string>
+    <string name="wc_champion_banner">CHAMPION: %1$s!  2nd %2$s · 3rd %3$s</string>
+    <!-- Max ~12 chars -->
+    <string name="wc_new_after_finish">NEW WC</string>
+    <string name="wc_next_match_meta">· YOU: %1$s (%2$s) · %3$s · %4$s</string>
+    <string name="wc_eliminated_prompt">%1$s eliminated. Simulate remaining knockout rounds?</string>
+    <!-- Max ~18 chars -->
+    <string name="wc_simulate_rest">SIMULATE REST</string>
+    <!-- Max ~12 chars -->
+    <string name="wc_group_title">GROUP %1$s</string>
+    <!-- Max ~14 chars -->
+    <string name="wc_table_columns">GP  GD   PTS</string>
+    <string name="wc_ko_locked_title">KNOCKOUT STAGE STARTS AFTER GROUPS</string>
+    <string name="wc_ko_locked_desc">Top 2 of each group (A–D) advance to the quarterfinals.</string>
+    <!-- Max ~14 chars -->
+    <string name="wc_col_qf">QUARTERFINALS</string>
+    <!-- Max ~14 chars -->
+    <string name="wc_col_sf">SEMIFINALS</string>
+    <!-- Max ~16 chars -->
+    <string name="wc_col_medals">FINAL &amp; BRONZE</string>
+    <string name="wc_tbd">TBD</string>
+    <string name="wc_stage_group">Group Stage</string>
+    <string name="wc_stage_qf">Quarterfinal</string>
+    <string name="wc_stage_sf">Semifinal</string>
+    <string name="wc_stage_medals">Medal Round</string>
+    <string name="wc_stage_finished">WC Finished</string>
+    <string name="wc_fixture_group_day">Group %1$s · Day %2$d</string>
+    <string name="wc_fixture_qf">Quarterfinal %1$d</string>
+    <string name="wc_fixture_sf">Semifinal %1$d</string>
+    <string name="wc_fixture_bronze">Bronze Match</string>
+    <string name="wc_fixture_final">World Cup Final</string>
     <!-- Game Screen: Touch Controls, Pause & Summaries -->
-    <string name="ctrl_btn_shot">VETO</string>
-    <string name="ctrl_btn_steal">RIISTO</string>
-    <string name="ctrl_btn_check">TAKLA</string>
-    <string name="ctrl_btn_pass">SYÖTTÖ</string>
-    <string name="ctrl_btn_switch">VAIHTO</string>
+    <!-- Max ~6 chars (fits inside round action button) -->
+    <string name="ctrl_btn_shot">SHOT</string>
+    <!-- Max ~6 chars -->
+    <string name="ctrl_btn_steal">STEAL</string>
+    <!-- Max ~6 chars -->
+    <string name="ctrl_btn_check">CHECK</string>
+    <!-- Max ~6 chars -->
+    <string name="ctrl_btn_pass">PASS</string>
+    <!-- Max ~6 chars -->
+    <string name="ctrl_btn_switch">SWAP</string>
+    <!-- Max ~6 chars -->
     <string name="ctrl_btn_super">SUPER!</string>
-    <string name="ctrl_btn_lob">NOSTO</string>
-
-    <string name="pause_title">PELI TAUOLLA</string>
-    <string name="pause_controls_hint">Sauva: 360° liike  ·  A: Syöttö / Vaihda pelaajaa\nB lyhyt (&lt;0.2s): Riisto  ·  B pohjassa: Taklaus / Lataa laukaus\nS: Nosto / Superlaukaus  ·  Vastustajan suoja-alue = ALUE-KO!</string>
-    <string name="pause_resume">JATKA PELIÄ</string>
-    <string name="pause_sound_off">CHIPTUNE-ÄÄNI: POIS (PÄÄLLE)</string>
-    <string name="pause_sound_on">CHIPTUNE-ÄÄNI: PÄÄLLÄ (MYKISTÄ)</string>
-    <string name="pause_exit_match">POISTU OTTELUSTA</string>
-
-    <string name="summary_period_title">ERÄN %1$d YHTEENVETO</string>
-    <string name="summary_period_sub">ERÄ %1$d: %2$d : %3$d  ·  PUOLTENVAIHTO SEURAA</string>
-    <string name="summary_waiting_host">ODOTETAAN ISÄNTÄÄ ERÄÄN %1$d...</string>
-    <string name="summary_next_period">JATKA ERÄÄN %1$d</string>
-    <string name="summary_team_wins">%1$s VOITTAA!</string>
-    <string name="summary_draw">TASAPELI!</string>
-    <string name="summary_stat_shots">LAUKAUKSET</string>
-    <string name="summary_stat_saves">TORJUNNAT</string>
-    <string name="summary_stat_saves_mega">TORJUNNAT (MEGA)</string>
-    <string name="summary_stat_steals">RIISTOT</string>
-    <string name="summary_stat_kos_combined">KO:T (TAKLAUS/ALUE)</string>
-    <string name="summary_stat_bodycheck_kos">TAKLAUS-KO:T</string>
-    <string name="summary_stat_zone_kos">ALUE-KO:T</string>
-    <string name="summary_stat_supershots">SUPERLAUKAUKSET</string>
-    <string name="summary_stat_possession">PALLONHALLINTA</string>
-    <string name="summary_top_scorer_one">PARAS MAALINTEKIJÄ: #%1$d %2$s (%3$s) · %4$d MAALI</string>
-    <string name="summary_top_scorer_many">PARAS MAALINTEKIJÄ: #%1$d %2$s (%3$s) · %4$d MAALIA</string>
-
-    <!-- In-Game Pixel Canvas Banners & Popups -->
-    <string name="game_banner_faceoff">ALOITUS!</string>
-    <string name="game_banner_goal_team">MAALI! %1$s!</string>
-    <string name="game_banner_goal">MAALI!</string>
-    <string name="game_banner_mega_save">HUIPPUTORJUNTA!</string>
-    <string name="game_banner_saved">TORJUTTU!</string>
-    <string name="game_banner_period">ERÄ %1$d</string>
-    <string name="game_banner_period_sub">PUOLTENVAIHTO! · %1$d SUPERLAUKAUSTA</string>
-    <string name="game_banner_period_end">ERÄ %1$d PÄÄTTYI</string>
-    <string name="game_banner_full_time">LOPPU!</string>
-    <string name="game_popup_zone_ko">ALUE-KO!</string>
-    <string name="game_banner_shooter_ready">LAUKOJA VALMIS</string>
-    <string name="game_banner_penalty_sub">RANKKARI %1$d/3 · %2$s</string>
-    <string name="game_penalty_hint_ai">%1$s LAUKOO!</string>
-    <string name="game_penalty_hint_you_shoot">SINÄ (%1$s) LAUOT!</string>
-    <string name="game_penalty_hint_you_goalie">OLET MAALISSA · %1$s HYÖKKÄÄ!</string>
-    <string name="game_banner_penalty_goal">MAALI!</string>
-    <string name="game_banner_penalty_miss">OHI!</string>
-    <string name="game_banner_penalty_violation">RIKE</string>
-    <string name="game_banner_penalty_crease_sub">SUOJA-ALUEELLE ASTUTTU · %1$s %2$d : %3$d %4$s</string>
-    <string name="game_banner_team_wins">%1$s VOITTAA!</string>
-    <string name="game_banner_penalty_duel_score">RANKKARIKISA %1$d : %2$d</string>
-    <string name="game_hud_pen_round">RL %1$d/3</string>
-    <string name="game_hud_period_prefix">E%1$d</string>
-    <string name="game_hud_ot">JA</string>
+    <!-- Max ~6 chars -->
+    <string name="ctrl_btn_lob">LOB</string>
+    <string name="pause_title">GAME PAUSED</string>
+    <string name="pause_controls_hint">Stick: 360° Move  ·  A: Pass / Switch player\nTap B (&lt;0.2s): Steal  ·  Hold B: Bodycheck / Charge shot\nS: Lob / SuperShot  ·  Opponent goal crease = ZONE KO!</string>
+    <string name="pause_resume">RESUME</string>
+    <string name="pause_sound_off">CHIPTUNE SOUND: OFF (UNMUTE)</string>
+    <string name="pause_sound_on">CHIPTUNE SOUND: ON (MUTE)</string>
+    <string name="pause_exit_match">LEAVE MATCH</string>
+    <string name="summary_period_title">PERIOD %1$d SUMMARY</string>
+    <string name="summary_period_sub">PERIOD %1$d: %2$d : %3$d  ·  SWITCHING ENDS NEXT</string>
+    <string name="summary_waiting_host">WAITING FOR HOST FOR PERIOD %1$d...</string>
+    <string name="summary_next_period">CONTINUE TO PERIOD %1$d</string>
+    <string name="summary_team_wins">%1$s WINS!</string>
+    <string name="summary_draw">DRAW!</string>
+    <!-- Max ~16 chars -->
+    <string name="summary_stat_shots">SHOTS</string>
+    <!-- Max ~16 chars -->
+    <string name="summary_stat_saves">SAVES</string>
+    <!-- Max ~18 chars -->
+    <string name="summary_stat_saves_mega">SAVES (MEGA)</string>
+    <!-- Max ~16 chars -->
+    <string name="summary_stat_steals">STEALS</string>
+    <!-- Max ~18 chars -->
+    <string name="summary_stat_kos_combined">KOs (CHECK/ZONE)</string>
+    <!-- Max ~16 chars -->
+    <string name="summary_stat_bodycheck_kos">BODYCHECK KOs</string>
+    <!-- Max ~16 chars -->
+    <string name="summary_stat_zone_kos">ZONE KOs</string>
+    <!-- Max ~16 chars -->
+    <string name="summary_stat_supershots">SUPERSHOTS</string>
+    <!-- Max ~16 chars -->
+    <string name="summary_stat_possession">POSSESSION</string>
+    <string name="summary_top_scorer_one">TOP SCORER: #%1$d %2$s (%3$s) · %4$d GOAL</string>
+    <string name="summary_top_scorer_many">TOP SCORER: #%1$d %2$s (%3$s) · %4$d GOALS</string>
+    <!-- In-Game Pixel Canvas Banners & Popups (5x7 bitmap font — keep concise!) -->
+    <!-- Max ~16 chars -->
+    <string name="game_banner_faceoff">FACE-OFF!</string>
+    <!-- Max ~16 chars -->
+    <string name="game_banner_goal_team">GOAL! %1$s!</string>
+    <!-- Max ~12 chars -->
+    <string name="game_banner_goal">GOAL!</string>
+    <!-- Max ~14 chars -->
+    <string name="game_banner_mega_save">MEGA SAVE!</string>
+    <!-- Max ~14 chars -->
+    <string name="game_banner_saved">SAVED!</string>
+    <!-- Max ~18 chars -->
+    <string name="game_banner_period">PERIOD %1$d</string>
+    <!-- Max ~34 chars -->
+    <string name="game_banner_period_sub">SWITCH ENDS! · %1$d SUPERSHOTS</string>
+    <!-- Max ~20 chars -->
+    <string name="game_banner_period_end">END OF PERIOD %1$d</string>
+    <!-- Max ~14 chars -->
+    <string name="game_banner_full_time">FULL TIME!</string>
+    <!-- Max ~10 chars -->
+    <string name="game_popup_zone_ko">ZONE KO!</string>
+    <!-- Max ~16 chars -->
+    <string name="game_banner_shooter_ready">SHOOTER READY</string>
+    <!-- Max ~38 chars -->
+    <string name="game_banner_penalty_sub">PENALTY %1$d/3 · %2$s</string>
+    <!-- Max ~22 chars -->
+    <string name="game_penalty_hint_ai">%1$s SHOOTS!</string>
+    <!-- Max ~22 chars -->
+    <string name="game_penalty_hint_you_shoot">YOU (%1$s) SHOOT!</string>
+    <!-- Max ~26 chars -->
+    <string name="game_penalty_hint_you_goalie">YOU IN GOAL · %1$s ATTACKS!</string>
+    <!-- Max ~14 chars -->
+    <string name="game_banner_penalty_goal">SCORED!</string>
+    <!-- Max ~14 chars -->
+    <string name="game_banner_penalty_miss">MISSED!</string>
+    <!-- Max ~14 chars -->
+    <string name="game_banner_penalty_violation">VIOLATION</string>
+    <!-- Max ~36 chars -->
+    <string name="game_banner_penalty_crease_sub">ENTERED CREASE · %1$s %2$d : %3$d %4$s</string>
+    <!-- Max ~18 chars -->
+    <string name="game_banner_team_wins">%1$s WINS!</string>
+    <!-- Max ~24 chars -->
+    <string name="game_banner_penalty_duel_score">PENALTY DUEL %1$d : %2$d</string>
+    <!-- Max ~10 chars -->
+    <string name="game_hud_pen_round">PEN %1$d/3</string>
+    <!-- Max ~4 chars -->
+    <string name="game_hud_period_prefix">P%1$d</string>
+    <!-- Max ~4 chars -->
+    <string name="game_hud_ot">OT</string>
+    <!-- Max ~4 chars -->
     <string name="game_hud_sec_suffix">%1$dS</string>
-
     <!-- Local Wi-Fi LAN Lobby -->
-    <string name="lan_title">PAIKALLINEN WI-FI-MONINPELI (OFFLINE)</string>
-    <string name="lan_subtitle">TCP-aula + UDP 25Hz tilannekuvat · NSD-haku &amp; Hotspot IP:Portti</string>
-    <string name="lan_mode_host">ISÄNNÖI (P1)</string>
-    <string name="lan_mode_join">LIITY (P2)</string>
-    <string name="lan_host_panel_title">WI-FI / HOTSPOT-ISÄNTÄ</string>
-    <string name="lan_your_ip">Paikallinen IP-osoitteesi: %1$s</string>
-    <string name="lan_port_code">4-numeroinen porttikoodi: %1$d</string>
-    <string name="lan_host_active">ISÄNTÄ KÄYNNISSÄ (KÄYNNISTÄ UUD.)</string>
-    <string name="lan_host_start">KÄYNNISTÄ WI-FI-ISÄNTÄ</string>
-    <string name="lan_found_hosts">LÖYDETYT WI-FI-ISÄNNÄT (NSD)</string>
-    <string name="lan_no_hosts_hint">Isäntää ei vielä löytynyt NSD:llä. Puhelin-hotspotissa syötä IP ja 4-numeroinen portti alle.</string>
-    <string name="lan_manual_join_title">MANUAALINEN HOTSPOT-LIITTYMINEN</string>
-    <string name="lan_host_ip_label">Isännän IP</string>
-    <string name="lan_port_label">Portti</string>
-    <string name="lan_connect_ip_port">YHDISTÄ IP:LLÄ JA PORTILLA</string>
-    <string name="lan_status_idle">Tila: Valmis</string>
-    <string name="lan_status_listening">Tila: Odotetaan pelaajaa Wi-Fi-verkossa...</string>
-    <string name="lan_status_connecting">Tila: Yhdistetään...</string>
-    <string name="lan_status_connected">Yhdistetty pelaajaan %1$s!</string>
-    <string name="lan_status_error">Virhe: %1$s</string>
-    <string name="lan_teams_ready_title">JOUKKUEET &amp; VALMIUS</string>
-    <string name="lan_host_team_label">ISÄNTÄ: %1$s</string>
-    <string name="lan_guest_team_label">VIERAS: %1$s</string>
-    <string name="lan_ready_cta">ILMOITA VALMIUS</string>
-
+    <string name="lan_title">LOCAL WI-FI MULTIPLAYER (OFFLINE)</string>
+    <string name="lan_subtitle">TCP Lobby + UDP 25Hz Snapshots · NSD Auto-Discovery &amp; Hotspot IP:Port</string>
+    <!-- Max ~14 chars -->
+    <string name="lan_mode_host">HOST (P1)</string>
+    <!-- Max ~14 chars -->
+    <string name="lan_mode_join">JOIN (P2)</string>
+    <string name="lan_host_panel_title">WI-FI / HOTSPOT HOST</string>
+    <string name="lan_your_ip">Your local IP: %1$s</string>
+    <string name="lan_port_code">4-digit port code: %1$d</string>
+    <string name="lan_host_active">HOST ACTIVE (RESTART)</string>
+    <string name="lan_host_start">START WI-FI HOST</string>
+    <string name="lan_found_hosts">DISCOVERED WI-FI HOSTS (NSD)</string>
+    <string name="lan_no_hosts_hint">No host found via NSD yet. On a phone hotspot, enter IP &amp; 4-digit port below.</string>
+    <string name="lan_manual_join_title">MANUAL HOTSPOT JOIN</string>
+    <string name="lan_host_ip_label">Host IP</string>
+    <string name="lan_port_label">Port</string>
+    <string name="lan_connect_ip_port">CONNECT BY IP &amp; PORT</string>
+    <string name="lan_status_idle">Status: Ready</string>
+    <string name="lan_status_listening">Status: Waiting for player on Wi-Fi...</string>
+    <string name="lan_status_connecting">Status: Connecting...</string>
+    <string name="lan_status_connected">Connected to %1$s!</string>
+    <string name="lan_status_error">Error: %1$s</string>
+    <string name="lan_teams_ready_title">TEAMS &amp; READY STATUS</string>
+    <string name="lan_host_team_label">HOST: %1$s</string>
+    <string name="lan_guest_team_label">GUEST: %1$s</string>
+    <!-- Max ~16 chars -->
+    <string name="lan_ready_cta">MARK READY</string>
     <!-- Online Lobby -->
-    <string name="online_auth_title">VERKKOAULA (INTERNET)</string>
-    <string name="online_auth_subtitle">Google-kirjautuminen 6-merkkisille Firebase-huonekoodeille</string>
-    <string name="online_sign_in_heading">KIRJAUDU GOOGLELLA</string>
-    <string name="online_sign_in_desc">Verkkohuonekoodit (joukkuevalinta &amp; valmiustila Firebase Firestoressa) vaativat turvallisen Google-kirjautumisen. Paikallinen peli ja Wi-Fi LAN toimivat aina ilman kirjautumista.</string>
-    <string name="online_signing_in">Kirjaudutaan...</string>
-    <string name="online_sign_in_button">KIRJAUDU GOOGLE-TILILLÄ</string>
-    <string name="online_lobby_title">VERKKOAULA (FIREBASE)</string>
-    <string name="online_lobby_subtitle">Kirjautunut: %1$s · 6-merkkinen huonekoodi</string>
-    <string name="online_sign_out">KIRJAUDU ULOS</string>
-    <string name="online_create_room_title">LUO UUSI HUONE</string>
-    <string name="online_create_room_desc">Luo 6-merkkisen huonekoodin Firestoreen. Jaa koodi vastustajallesi.</string>
-    <string name="online_create_room_button">LUO HUONEKOODI</string>
-    <string name="online_join_room_title">LIITY HUONEESEEN KOODILLA</string>
-    <string name="online_room_code_input_label">6-merkkinen koodi</string>
-    <string name="online_room_code_label">HUONEKOODI</string>
-    <string name="online_host_slot">ISÄNTÄ: %1$s (%2$s)</string>
-    <string name="online_guest_slot">VIERAS: %1$s (%2$s)</string>
-    <string name="online_picking_team">Valitsee joukkuetta...</string>
-    <string name="online_waiting_guest">Odotetaan vieraspelaajaa...</string>
-    <string name="online_start_match">ALOITA OTTELU</string>
-    <string name="online_relay_status_title">REAALIAIKAISEN RELAYN TILA</string>
-    <string name="online_relay_connected">WebSocket-relay yhdistetty (%1$s). Verkko-ottelu valmiina!</string>
-    <string name="online_relay_connecting">Yhdistetään WebSocket-relayhin (%1$s)...</string>
-    <string name="online_relay_unconfigured">WebSocket-relayta ei ole määritetty. Firestore-aula (huonekoodi, joukkue, valmius) toimii livenä – 60 Hz verkko-ottelua varten syötä wss:// relay-osoite Asetuksissa.</string>
-    <string name="online_relay_error">Relay ei vastaa: %1$s. Tarkista palvelimen osoite Asetuksista.</string>
-    <string name="online_relay_none">Relay-palvelinta ei ole syötetty.</string>
-    <string name="online_relay_ready">Relay valmis: %1$s</string>
-    <string name="online_relay_unconfigured_short">Relay-palvelinta ei määritetty (katso Asetukset).</string>
-    <string name="online_configure_relay">MÄÄRITÄ RELAY-OSOITE</string>
-    <string name="online_arch_note_title">ARKKITEHTUURIMUISTIO</string>
-    <string name="online_arch_note_body">• Aula &amp; huonekoodit: Livenä Firebase Firestoressa.\n• Fysiikka: Isäntäohjattu (60 Hz isäntä, 25 Hz tilannekuvat).\n• Ei nettiä? Käytä Wi-Fi LANia suoraan ilman palvelinta!</string>
-    <string name="online_error_room_closed">Isäntä sulki huoneen %1$s.</string>
-    <string name="online_error_lobby_conn">Aulan yhteysvirhe</string>
-    <string name="online_error_create_failed">Huoneen luonti epäonnistui.</string>
-    <string name="online_error_join_failed">Huoneeseen liittyminen epäonnistui.</string>
-
+    <string name="online_auth_title">ONLINE LOBBY (INTERNET)</string>
+    <string name="online_auth_subtitle">Google Sign-In for 6-character Firebase room codes</string>
+    <string name="online_sign_in_heading">SIGN IN WITH GOOGLE</string>
+    <string name="online_sign_in_desc">Google Sign-In is required for online room codes (team selection &amp; ready sync via Firebase Firestore). Local play &amp; Wi-Fi LAN work anytime without sign-in.</string>
+    <string name="online_signing_in">Signing in...</string>
+    <string name="online_sign_in_button">SIGN IN WITH GOOGLE</string>
+    <string name="online_lobby_title">ONLINE LOBBY (FIREBASE)</string>
+    <string name="online_lobby_subtitle">Signed in as %1$s · 6-character room code</string>
+    <!-- Max ~12 chars -->
+    <string name="online_sign_out">SIGN OUT</string>
+    <string name="online_create_room_title">CREATE NEW ROOM</string>
+    <string name="online_create_room_desc">Generates a 6-character room code in Firestore. Share the code with your opponent.</string>
+    <string name="online_create_room_button">CREATE ROOM CODE</string>
+    <string name="online_join_room_title">JOIN ROOM BY CODE</string>
+    <string name="online_room_code_input_label">6-character code</string>
+    <string name="online_room_code_label">ROOM CODE</string>
+    <string name="online_host_slot">HOST: %1$s (%2$s)</string>
+    <string name="online_guest_slot">GUEST: %1$s (%2$s)</string>
+    <string name="online_picking_team">Picking team...</string>
+    <string name="online_waiting_guest">Waiting for guest player...</string>
+    <string name="online_start_match">START MATCH</string>
+    <string name="online_relay_status_title">REAL-TIME RELAY STATUS</string>
+    <string name="online_relay_connected">WebSocket relay connected (%1$s). Real-time internet match ready!</string>
+    <string name="online_relay_connecting">Connecting to WebSocket relay (%1$s)...</string>
+    <string name="online_relay_unconfigured">No WebSocket relay configured. The Firestore lobby (room code, team pick, ready) works live – to play the 60 Hz match over the internet, enter a wss:// relay URL in Settings.</string>
+    <string name="online_relay_error">Relay unreachable: %1$s. Check the server URL in Settings.</string>
+    <string name="online_relay_none">No relay server configured.</string>
+    <string name="online_relay_ready">Relay ready: %1$s</string>
+    <string name="online_relay_unconfigured_short">No relay server configured (see Settings).</string>
+    <string name="online_configure_relay">CONFIGURE RELAY URL</string>
+    <string name="online_arch_note_title">ARCHITECTURE NOTE</string>
+    <string name="online_arch_note_body">• Lobby &amp; room codes: Live via Firebase Firestore.\n• Match physics: Host-authoritative (60 Hz host, 25 Hz snapshots).\n• No internet? Use Wi-Fi LAN directly without a server!</string>
+    <string name="online_error_room_closed">Room %1$s was closed by the host.</string>
+    <string name="online_error_lobby_conn">Lobby connection error</string>
+    <string name="online_error_create_failed">Could not create room.</string>
+    <string name="online_error_join_failed">Failed to join room.</string>
     <!-- Settings & Records Screen -->
-    <string name="settings_title">ENNÄTYKSET &amp; ASETUKSET</string>
-    <string name="settings_subtitle">Tallennettu paikallisesti (DataStore) · Bluetooth-ohjain tunnistetaan automaattisesti</string>
-    <string name="settings_audio_profile">ÄÄNET &amp; PROFIILI</string>
-    <string name="settings_sfx_muted">CHIPTUNE-ÄÄNET: MYKISTETTY</string>
-    <string name="settings_sfx_active">CHIPTUNE-ÄÄNET: PÄÄLLÄ</string>
-    <string name="settings_nickname_label">Pelaajanimi (LAN &amp; Online)</string>
-    <string name="settings_language_title">KIELI</string>
-    <string name="settings_language_system">Järjestelmä (Auto)</string>
-    <string name="settings_relay_title">ETÄ-RELAYPALVELIN (WEBSOCKET)</string>
-    <string name="settings_relay_desc">Valinnainen wss://-osoite reaaliaikaisiin verkko-otteluihin (OkHttp WebSocket). Jätä tyhjäksi, jos et käytä ulkoista relayta.</string>
-    <string name="settings_relay_hint">esim. %1$s</string>
-    <string name="settings_defaults_title">OLETUSPELIAIKA &amp; TEKOÄLY</string>
-    <string name="settings_ads_title">MAINOKSET</string>
-    <string name="settings_ad_free_active">MAINOKSETON KÄYTÖSSÄ</string>
-    <string name="settings_remove_ads">POISTA MAINOKSET</string>
-    <string name="settings_remove_ads_price">POISTA MAINOKSET (%1$s)</string>
-    <string name="settings_purchase_loading">LADATAAN OSTOA...</string>
-    <string name="settings_restore_purchases">PALAUTA OSTOT</string>
-    <string name="settings_restoring_purchases">TARKISTETAAN OSTOJA...</string>
-    <string name="settings_privacy_options">TIETOSUOJA-ASETUKSET</string>
-    <string name="settings_ads_note">Poistaa mainosbannerit ja väliaikamainokset. Halli- ja laitalogot pysyvät osana kenttää.</string>
-    <string name="settings_debug_remove_ads">Testi: Mainokset poistettu (Debug)</string>
-    <string name="settings_records_title">URAENNÄTYKSET</string>
-    <string name="settings_rec_wc_titles">Voitetut MM-tittelit</string>
-    <string name="settings_rec_matches_played">Pelatut ottelut</string>
-    <string name="settings_rec_matches_won">Voitot yhteensä</string>
-    <string name="settings_rec_goals">Tehdyt maalit</string>
-    <string name="settings_rec_supershots">Lauotut superlaukaukset</string>
-    <string name="settings_rec_kos">Taklaus-KO:t</string>
-    <string name="settings_rec_penalty_wins">Voitetut rankkarikisat</string>
-    <string name="settings_reset_records">NOLLAA ENNÄTYKSET</string>
-    <string name="settings_controls_title">OHJAUS (KOSKETUS &amp; BLUETOOTH)</string>
-    <string name="settings_controls_body">• Ristiohjain / Vasen sauva: Liiku &amp; tähtää\n• A: Syöttö / Vaihda pelaajaa\n• B: Laukaus (pohjassa = lataa) / Taklaus-KO\n• S / X / R1: Superlaukaus (5 askelta / suoraan syötöstä) tai korkea nosto</string>
-    <string name="settings_info_title">TIETOA</string>
-    <string name="settings_info_ai_disclaimer">Tätä peliä kehitetään tekoälyn avustuksella (mm. Google AI Studio ja Gemini). Konsepti, pelimekaniikat, tasapainotus, testaus sekä kaikkien muutosten lopullinen tarkistus ovat kehittäjän vastuulla.</string>
-
+    <string name="settings_title">RECORDS &amp; SETTINGS</string>
+    <string name="settings_subtitle">Saved locally (DataStore) · Bluetooth gamepad detected automatically</string>
+    <string name="settings_audio_profile">AUDIO &amp; PROFILE</string>
+    <string name="settings_sfx_muted">CHIPTUNE SFX: MUTED</string>
+    <string name="settings_sfx_active">CHIPTUNE SFX: ON</string>
+    <string name="settings_nickname_label">Player name (LAN &amp; Online)</string>
+    <string name="settings_language_title">LANGUAGE</string>
+    <string name="settings_language_system">System (Auto)</string>
+    <string name="settings_relay_title">REMOTE RELAY SERVER (WEBSOCKET)</string>
+    <string name="settings_relay_desc">Optional wss:// URL for real-time internet matches (OkHttp WebSocket). Leave blank if not running an external relay.</string>
+    <string name="settings_relay_hint">e.g. %1$s</string>
+    <string name="settings_defaults_title">DEFAULT MATCH TIME &amp; AI</string>
+    <string name="settings_ads_title">ADS</string>
+    <string name="settings_ad_free_active">AD-FREE ACTIVE</string>
+    <string name="settings_remove_ads">REMOVE ADS</string>
+    <string name="settings_remove_ads_price">REMOVE ADS (%1$s)</string>
+    <string name="settings_purchase_loading">LOADING PURCHASE...</string>
+    <string name="settings_restore_purchases">RESTORE PURCHASES</string>
+    <string name="settings_restoring_purchases">CHECKING PURCHASES...</string>
+    <string name="settings_privacy_options">PRIVACY SETTINGS</string>
+    <string name="settings_ads_note">Removes ad banners and interstitial breaks. Arena and rink board logos remain part of the court.</string>
+    <string name="settings_debug_remove_ads">Test: Ads removed (Debug)</string>
+    <string name="settings_records_title">CAREER RECORDS</string>
+    <string name="settings_rec_wc_titles">World Cup titles won</string>
+    <string name="settings_rec_matches_played">Matches played</string>
+    <string name="settings_rec_matches_won">Total wins</string>
+    <string name="settings_rec_goals">Goals scored</string>
+    <string name="settings_rec_supershots">SuperShots fired</string>
+    <string name="settings_rec_kos">Bodycheck KOs landed</string>
+    <string name="settings_rec_penalty_wins">Penalty duels won</string>
+    <string name="settings_reset_records">RESET RECORDS</string>
+    <string name="settings_controls_title">CONTROLS (TOUCH &amp; BLUETOOTH)</string>
+    <string name="settings_controls_body">• D-Pad / Left Stick: Move &amp; aim\n• A: Pass / Switch player\n• B: Shoot (hold = charge) / Bodycheck KO\n• S / X / R1: SuperShot (5 steps / volley) or High Lob</string>
+    <string name="settings_info_title">INFO</string>
+    <string name="settings_info_ai_disclaimer">This game is developed with AI assistance (including Google AI Studio and Gemini). Concept, gameplay design, balancing, testing, and final review of all changes remain with the developer.</string>
     <!-- 16 IFF Nations -->
-    <string name="team_swe">Ruotsi</string>
-    <string name="team_fin">Suomi</string>
-    <string name="team_cze">Tšekki</string>
+    <string name="team_swe">Sweden</string>
+    <string name="team_fin">Finland</string>
+    <string name="team_cze">Czechia</string>
     <string name="team_lat">Latvia</string>
-    <string name="team_sui">Sveitsi</string>
+    <string name="team_sui">Switzerland</string>
     <string name="team_svk">Slovakia</string>
-    <string name="team_ger">Saksa</string>
-    <string name="team_nor">Norja</string>
-    <string name="team_est">Viro</string>
-    <string name="team_den">Tanska</string>
-    <string name="team_pol">Puola</string>
-    <string name="team_phi">Filippiinit</string>
-    <string name="team_tha">Thaimaa</string>
+    <string name="team_ger">Germany</string>
+    <string name="team_nor">Norway</string>
+    <string name="team_est">Estonia</string>
+    <string name="team_den">Denmark</string>
+    <string name="team_pol">Poland</string>
+    <string name="team_phi">Philippines</string>
+    <string name="team_tha">Thailand</string>
     <string name="team_aus">Australia</string>
-    <string name="team_can">Kanada</string>
+    <string name="team_can">Canada</string>
     <string name="team_slo">Slovenia</string>
-
-    <!-- 16 Team SuperShots -->
-    <string name="ss_meteor_beam_name">Meteorisäde</string>
-    <string name="ss_meteor_beam_desc">Suora raketti, joka sinkoaa maalivahdin verkkoon</string>
-    <string name="ss_sisu_wave_name">Sisu-aalto</string>
-    <string name="ss_sisu_wave_desc">Nopea S-kaari terävällä loppukoukulla</string>
-    <string name="ss_zorro_tornado_name">Zorro-tornado</string>
-    <string name="ss_zorro_tornado_desc">Tiukka nouseva spiraali yläriman alle</string>
-    <string name="ss_baltic_zigzag_name">Itämeren siksak</string>
-    <string name="ss_baltic_zigzag_desc">Jyrkkä Z-kuvio suoraan parhaalle sektorille</string>
-    <string name="ss_alpine_hammer_name">Alppivasara</string>
-    <string name="ss_alpine_hammer_desc">Jyrkkä kaari, joka pomppaa lattiasta ylös</string>
-    <string name="ss_tatra_phantom_name">Tatra-aave</string>
-    <string name="ss_tatra_phantom_desc">Kolme välkkyvää palloa, yksi osuu maaliin</string>
-    <string name="ss_board_pinball_name">Laitaflipperi</string>
-    <string name="ss_board_pinball_desc">Kerää vauhtia laidasta ja hakeutuu maaliin</string>
-    <string name="ss_fjord_stop_name">Vuonopysäytys</string>
-    <string name="ss_fjord_stop_desc">Pysähtyy maalivahdin edessä ja räjähtää sisään</string>
-    <string name="ss_baltic_hopper_name">Baltian pomppu</string>
-    <string name="ss_baltic_hopper_desc">Korkeita superpallopomppuja kohti maalia</string>
-    <string name="ss_kattegat_curve_name">Kattegatin kierre</string>
-    <string name="ss_kattegat_curve_desc">Vahva banaanikierre takakulmaan</string>
-    <string name="ss_wisla_drill_name">Wisla-pora</string>
-    <string name="ss_wisla_drill_desc">Porautuu suoraan puolustajien läpi</string>
-    <string name="ss_typhoon_spin_name">Taifuunipyörre</string>
-    <string name="ss_typhoon_spin_desc">Kiertää hetken ja ampuu suorana laserina</string>
-    <string name="ss_monsoon_drop_name">Monsuunipudotus</string>
-    <string name="ss_monsoon_drop_desc">Matala veto, joka sukeltaa jyrkästi ennen aluetta</string>
-    <string name="ss_boomerang_name">Bumerangi</string>
-    <string name="ss_boomerang_desc">Kiertää hieman ohi ja kaartaa takaisin maaliin</string>
-    <string name="ss_timber_check_name">Tukkitaklaus</string>
-    <string name="ss_timber_check_desc">Matala pommi leveällä KO-paineaallolla</string>
-    <string name="ss_triglav_blip_name">Triglav-välähdys</string>
-    <string name="ss_triglav_blip_desc">Kaksi terävää pikseliteleporttia eteenpäin</string>
+    <!-- 16 Team SuperShots (Names: max ~18 chars for in-game banner) -->
+    <!-- Max ~18 chars -->
+    <string name="ss_meteor_beam_name">Meteor Beam</string>
+    <string name="ss_meteor_beam_desc">Straight rocket that blasts the goalie into the net</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_sisu_wave_name">Sisu Wave</string>
+    <string name="ss_sisu_wave_desc">Fast S-curve with a sharp late hook</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_zorro_tornado_name">Zorro Tornado</string>
+    <string name="ss_zorro_tornado_desc">Tight upward spiral right under the crossbar</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_baltic_zigzag_name">Baltic Zigzag</string>
+    <string name="ss_baltic_zigzag_desc">Hard Z-cuts slashing across the slot</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_alpine_hammer_name">Alpine Hammer</string>
+    <string name="ss_alpine_hammer_desc">Steep arc that slams the floor and bounces high</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_tatra_phantom_name">Tatra Phantom</string>
+    <string name="ss_tatra_phantom_desc">Three flickering ball illusions, one scores</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_board_pinball_name">Board Pinball</string>
+    <string name="ss_board_pinball_desc">Charges speed off the boards and homes in on goal</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_fjord_stop_name">Fjord Stop</string>
+    <string name="ss_fjord_stop_desc">Freezes right in front of the goalie then blasts in</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_baltic_hopper_name">Baltic Hopper</string>
+    <string name="ss_baltic_hopper_desc">High super-ball hops bounding toward goal</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_kattegat_curve_name">Kattegat Curve</string>
+    <string name="ss_kattegat_curve_desc">Heavy banana curve into the far corner</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_wisla_drill_name">Wisla Drill</string>
+    <string name="ss_wisla_drill_desc">Grinds straight through defenders toward the net</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_typhoon_spin_name">Typhoon Spin</string>
+    <string name="ss_typhoon_spin_desc">Orbits briefly then fires a straight laser</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_monsoon_drop_name">Monsoon Drop</string>
+    <string name="ss_monsoon_drop_desc">Flat rocket that dives steeply before the crease</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_boomerang_name">Boomerang</string>
+    <string name="ss_boomerang_desc">Loops slightly wide then curves back into goal</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_timber_check_name">Timber Check</string>
+    <string name="ss_timber_check_desc">Low blast with a wide KO shockwave</string>
+    <!-- Max ~18 chars -->
+    <string name="ss_triglav_blip_name">Triglav Blip</string>
+    <string name="ss_triglav_blip_desc">Two crisp pixel teleports forward</string>
 </resources>
