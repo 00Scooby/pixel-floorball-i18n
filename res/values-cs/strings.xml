@@ -7,7 +7,6 @@
     <!-- Max ~10 chars -->
     <string name="common_continue">POKRAČOVAT</string>
     <!-- Max ~10 chars -->
-    <string name="common_menu">MENU</string>
     <!-- Max ~10 chars -->
     <string name="common_rematch">ODVETA</string>
     <!-- Max ~10 chars -->
@@ -72,9 +71,7 @@
     <!-- Max ~24 chars -->
     <string name="start_menu_penalty_duel">NÁJEZDY (3 NA 3)</string>
     <!-- Max ~12 chars -->
-    <string name="start_menu_lan_wifi">WI-FI LAN</string>
     <!-- Max ~12 chars -->
-    <string name="start_menu_online">ONLINE</string>
     <!-- Max ~26 chars -->
     <string name="start_menu_settings">REKORDY &amp; NASTAVENÍ</string>
     <!-- Max ~16 chars -->
@@ -95,7 +92,6 @@
     <!-- Max ~8 chars -->
     <string name="stat_shot">STŘELA</string>
     <!-- Max ~8 chars -->
-    <string name="stat_check">CHECK</string>
     <!-- Max ~8 chars -->
     <string name="stat_ko_res">ODOLN.</string>
     <!-- Max ~8 chars -->
@@ -103,7 +99,6 @@
     <string name="setup_supershot_label">SUPERSTŘELA: %1$s</string>
     <string name="setup_kit_header">DRES %1$s (%2$s) · KONTROLA BAREV</string>
     <!-- Max ~10 chars -->
-    <string name="kit_choice_auto">Auto</string>
     <!-- Max ~10 chars -->
     <string name="kit_choice_home">Domácí</string>
     <!-- Max ~10 chars -->
@@ -190,15 +185,13 @@
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_steal">SEBER</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_check">CHECK</string>
+    <!-- Max ~6 chars -->
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_pass">PŘIHR</string>
     <!-- Max ~6 chars -->
     <string name="ctrl_btn_switch">PŘEP</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_super">SUPER!</string>
     <!-- Max ~6 chars -->
-    <string name="ctrl_btn_lob">LOB</string>
     <string name="pause_title">HRA POZASTAVENA</string>
     <string name="pause_controls_hint">Páčka: 360° pohyb  ·  A: Přihrávka / Přepnout hráče\nKrátké B (&lt;0.2s): Odebrání  ·  Držet B: Bodyček / Nabít střelu\nS: Lob / Superstřela  ·  Soupeřovo brankoviště = ZÓNA KO!</string>
     <string name="pause_resume">POKRAČOVAT</string>
@@ -250,6 +243,9 @@
     <string name="game_banner_period_end">KONEC %1$d. TŘETINY</string>
     <!-- Max ~14 chars -->
     <string name="game_banner_full_time">KONEC!</string>
+    <!-- Max ~16 chars -->
+    <!-- Max ~32 chars -->
+    <!-- Max ~18 chars -->
     <!-- Max ~10 chars -->
     <string name="game_popup_zone_ko">ZÓNA KO!</string>
     <!-- Max ~16 chars -->
@@ -281,7 +277,6 @@
     <!-- Max ~4 chars -->
     <string name="game_hud_ot">PR</string>
     <!-- Max ~4 chars -->
-    <string name="game_hud_sec_suffix">%1$dS</string>
     <!-- Local Wi-Fi LAN Lobby -->
     <string name="lan_title">LOKÁLNÍ WI-FI MULTIPLAYER (OFFLINE)</string>
     <string name="lan_subtitle">TCP lobby + UDP 25Hz snímky · NSD auto-vyhledávání &amp; Hotspot IP:Port</string>
@@ -298,7 +293,6 @@
     <string name="lan_no_hosts_hint">Zatím žádný hostitel přes NSD. U mobilního hotspotu zadej IP a 4místný port níže.</string>
     <string name="lan_manual_join_title">RUČNÍ PŘIPOJENÍ PŘES HOTSPOT</string>
     <string name="lan_host_ip_label">IP hostitele</string>
-    <string name="lan_port_label">Port</string>
     <string name="lan_connect_ip_port">PŘIPOJIT PŘES IP &amp; PORT</string>
     <string name="lan_status_idle">Stav: Připraveno</string>
     <string name="lan_status_listening">Stav: Čekání na spoluhráče na Wi-Fi...</string>
@@ -311,13 +305,11 @@
     <!-- Max ~16 chars -->
     <string name="lan_ready_cta">JSEM PŘIPRAVEN</string>
     <!-- Online Lobby -->
-    <string name="online_auth_title">ONLINE LOBBY (INTERNET)</string>
     <string name="online_auth_subtitle">Přihlášení Google pro 6místné kódy místností Firebase</string>
     <string name="online_sign_in_heading">PŘIHLÁSIT PŘES GOOGLE</string>
     <string name="online_sign_in_desc">Pro online kódy místností (výběr týmu a připravenost přes Firebase Firestore) je vyžadováno bezpečné přihlášení Google. Lokální hra a Wi-Fi LAN fungují kdykoliv bez přihlášení.</string>
     <string name="online_signing_in">Přihlašování...</string>
     <string name="online_sign_in_button">PŘIHLÁSIT PŘES GOOGLE</string>
-    <string name="online_lobby_title">ONLINE LOBBY (FIREBASE)</string>
     <string name="online_lobby_subtitle">Přihlášen jako %1$s · 6místný kód místnosti</string>
     <!-- Max ~12 chars -->
     <string name="online_sign_out">ODHLÁSIT</string>
@@ -357,9 +349,7 @@
     <string name="settings_language_title">JAZYK</string>
     <string name="settings_language_system">Systém (Auto)</string>
     <!-- Max ~90 chars -->
-    <string name="settings_translate_hint">Found a typo or want another language? Help translate on Crowdin.</string>
     <!-- Max ~22 chars -->
-    <string name="settings_translate_cta">HELP ON CROWDIN</string>
     <string name="settings_relay_title">VZDÁLENÝ RELAY SERVER (WEBSOCKET)</string>
     <string name="settings_relay_desc">Volitelná wss:// URL pro real-time zápasy přes internet (OkHttp WebSocket). Ponech prázdné, pokud nepoužíváš externí relay.</string>
     <string name="settings_relay_hint">např. %1$s</string>
@@ -385,12 +375,11 @@
     <string name="settings_reset_records">VYNULOVAT REKORDY</string>
     <string name="settings_controls_title">OVLÁDÁNÍ (DOTYK &amp; BLUETOOTH)</string>
     <string name="settings_controls_body">• D-Pad / Levá páčka: Pohyb &amp; míření\n• A: Přihrávka / Přepnout hráče\n• B: Střela (držet = nabít) / Bodyček KO\n• S / X / R1: Superstřela (5 kroků / z první) nebo vysoký lob</string>
-    <string name="settings_info_title">INFO</string>
     <string name="settings_info_ai_disclaimer">Tato hra vzniká s podporou AI (mimo jiné Google AI Studio a Gemini). Koncept, zadání herních mechanik, vyvážení, testování i finální kontrola všech změn jsou plně v rukou vývojáře.</string>
     <!-- Max ~220 chars -->
-    <string name="settings_sponsor_hint">Interested in a rink board or floor slot? Pixel sizes, open slots, and details are on our sponsor page. Arena slots are independent of AdMob and stay visible even with ad-free.</string>
     <!-- Max ~22 chars -->
-    <string name="settings_sponsor_cta">INFO &amp; BOOKING</string>
+    <!-- Match-End Tie-Breaker Rule (Quick Match Setup) -->
+    <!-- HUD Interface Editor -->
     <!-- 16 IFF Nations -->
     <string name="team_swe">Švédsko</string>
     <string name="team_fin">Finsko</string>
