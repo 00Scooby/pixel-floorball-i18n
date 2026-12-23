@@ -1,7 +1,7 @@
 <resources>
     <!-- Brand & technical non-translatable entries -->
-    <string name="app_name" translatable="false">Pixel Unihockey</string>
-    <string name="app_title_banner" translatable="false">PIXEL UNIHOCKEY</string>
+    <string name="app_name" translatable="false">Pixel Floorball</string>
+    <string name="app_title_banner" translatable="false">PIXEL FLOORBALL</string>
     <string name="relay_url_example" translatable="false">wss://relay.example.com/ws</string>
     <string name="url_crowdin_project" translatable="false">https://crowdin.com/project/pixel-floorball</string>
     <string name="url_sponsor_info" translatable="false">https://00scooby.github.io/pixel-floorball-sponsors/</string>
